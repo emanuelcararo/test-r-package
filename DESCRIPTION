@@ -1,0 +1,27 @@
+Package: sarforms
+Title: Species-Area Relationship Functions Used in Ecology
+Version: 0.1.0
+Authors@R:
+    person("Emanuel", "Cararo", , "emanuelrampanellicararo@gmail.com",
+           role = c("aut", "cre"))
+Description: Closed-form species-area relationship (SAR) functions that dominate
+    the ecology literature of the last decade, plus a small fitting and
+    comparison layer on top of them. Evaluate any model with
+    sar_<model>(), fit it to island or site data with sar_fit(), and rank a
+    set of candidate models on one AICc table with sar_multifit(). The model
+    set follows the 2016-2026 usage evidence and the standard comparison sets
+    of Tjorve (2003, 2009), Matthews et al. (2019) and Carey et al. (2023).
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 3.5.0)
+Imports:
+    stats,
+    graphics,
+    utils
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+URL: https://github.com/emanuelcararo/test-r-package
+BugReports: https://github.com/emanuelcararo/test-r-package/issues
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.2.3
