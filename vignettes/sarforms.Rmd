@@ -1,0 +1,285 @@
+---
+title: "Simulated species-area patterns: what each model looks like, and when it wins"
+output:
+  rmarkdown::html_vignette:
+    toc: true
+vignette: >
+  %\VignetteIndexEntry{Simulated species-area patterns: what each model looks like, and when it wins}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r setup, include = FALSE}
+knitr::opts_chunk$set(
+  collapse = TRUE,
+  comment = "#>",
+  fig.width = 6,
+  fig.height = 4.2,
+  dpi = 110
+)
+library(sarforms)
+```
+
+This vignette is a workbench. Every dataset in it is *simulated from a known
+model*, so you can see what the fitting and comparison tools do when the answer
+is known in advance. Run it as-is, then change the parameters and re-run: that
+is the fastest way to build intuition for what an AICc table is actually
+telling you.
+
+Nothing here needs your data. Section 6 is the recipe for when you bring it.
+
+---
+
+## 1. The four shape families
+
+The 23 models in the package fall into four shapes. Two of them (power,
+logarithmic) never saturate; the other two (asymptotic, sigmoid) approach a
+ceiling.
+
+```{r shapes, fig.cap = "The four shape families, log-log axes. Same richness scale, different curvature."}
+area <- exp(seq(log(0.1), log(10000), length.out = 200))
+
+plot(area, sar_power(area, c = 6, z = 0.28), log = "xy", type = "l", lwd = 2,
+     ylim = c(2, 400), xlab = "Area (log scale)", ylab = "Species richness (log scale)",
+     col = "firebrick", main = "Shapes, not fits")
+lines(area, sar_logarithmic(area, c = 0, z = 60), col = "steelblue", lwd = 2)
+lines(area, sar_monod(area, d = 300, c = 200), col = "darkgreen", lwd = 2)
+lines(area, sar_morgan_mercer_flodin(area, d = 300, c = 40, z = 1.2),
+      col = "purple", lwd = 2, lty = 2)
+legend("bottomright", c("power", "logarithmic", "monod", "sigmoid (MMF)"),
+       col = c("firebrick", "steelblue", "darkgreen", "purple"),
+       lwd = 2, lty = c(1, 1, 1, 2), bty = "n", cex = 0.85)
+```
+
+Read the four curves for what they are, not for what they resemble:
+
+- **power** is a straight line in log-log space. That is what makes it the
+  default model: if it fits, the relationship has one interpretable slope, `z`.
+- **logarithmic** is a straight line in *semi*-log space, so on these axes it
+  bends downwards and never saturates.
+- **monod** and the sigmoid **MMF** share the ceiling of 300 and converge to it
+  above about 100. Below that they differ a lot: monod rises early, MMF
+  accelerates through its inflection and arrives late.
+
+That last point is the one to carry forward. Two models that agree at large
+areas can disagree completely at small ones, and your sampled range decides
+which region you are actually testing.
+
+---
+
+## 2. Pattern 1: a power-law world
+
+Build islands from `S = 12 * A^0.30` with lognormal scatter, then ask the
+package which model wins.
+
+```{r power-world}
+set.seed(2026)
+area_p <- exp(seq(log(0.1), log(5000), length.out = 14))
+rich_p <- sar_power(area_p, c = 12, z = 0.30) * rlnorm(length(area_p), 0, 0.06)
+
+mf_p <- sar_multifit(area_p, rich_p)
+head(mf_p$table[, c("model", "k", "aicc", "delta", "weight", "r2")], 6)
+```
+
+```{r power-world-plot, fig.cap = "Power world: the fitted curves of the top models sit on top of each other."}
+plot(mf_p, log = "xy")
+```
+
+Read the `delta` column, not `r2`. The winner and the runner-up have `r2`
+values that agree to four decimal places, yet a `delta` of almost 3, which is
+past the conventional cut-off of 2 for "no longer supported". The power model
+wins because the data were built from it, and the extra parameter of the
+three-parameter power variants buys almost nothing.
+
+```{r power-world-coef}
+fit_p <- sar_fit(area_p, rich_p, "power")
+round(coef(fit_p), 4)
+```
+
+The recovered `z` is close to the 0.30 that generated the data. That is the
+cheapest sanity check the package gives you: fit your own data, and see whether
+the exponent is in the 0.1-0.45 band the literature reports for islands.
+
+---
+
+## 3. Pattern 2: a saturating world, where the truth wins - barely
+
+Now build the same islands from a Monod model with a hard ceiling of 200 species.
+
+```{r saturating-world}
+set.seed(2026)
+area_s <- exp(seq(log(0.1), log(5000), length.out = 14))
+rich_s <- sar_monod(area_s, d = 200, c = 60) * rlnorm(length(area_s), 0, 0.05)
+
+mf_s <- sar_multifit(area_s, rich_s)
+head(mf_s$table[, c("model", "k", "aicc", "delta", "weight", "r2")], 6)
+```
+
+Monod wins, which is the reassuring case: the generating model is recovered.
+Now look at the rest of the column. The runner-up is `beta_p`, a four-parameter
+model, only 2.7 units back, and three different three-parameter curves tie with
+each other at 2.9. With 14 noisy points this table cannot separate "a hyperbola"
+from "a beta-P", and it will happily rank six models within 3 units. Recovery of
+the true model on synthetic data is not evidence that the same will happen on
+yours.
+
+What the table is genuinely good for is the practical question: does the choice
+change the answer?
+
+```{r saturating-world-plot, fig.cap = "Saturating world: inside the sampled range the curves agree, beyond it they diverge."}
+observed_max <- max(area_s)
+beyond <- exp(seq(log(observed_max), log(observed_max * 20), length.out = 50))
+
+plot(area_s, rich_s, log = "xy", pch = 19, col = "grey40",
+     xlim = c(0.1, observed_max * 20), ylim = c(4, 800),
+     xlab = "Area (log scale)", ylab = "Species richness (log scale)",
+     main = "Extrapolation beyond the sampled range")
+abline(v = observed_max, lty = 3, col = "grey50")
+
+fit_sat <- sar_fit(area_s, rich_s, "monod")
+fit_pow <- sar_fit(area_s, rich_s, "power")
+lines(beyond, predict(fit_sat, beyond), col = "darkgreen", lwd = 2)
+lines(beyond, predict(fit_pow, beyond), col = "firebrick", lwd = 2)
+text(observed_max * 1.05, 730, "sampled to here", srt = 90, cex = 0.7, col = "grey40")
+legend("bottomright", c("Monod (saturating)", "power (no ceiling)"),
+       col = c("darkgreen", "firebrick"), lwd = 2, bty = "n", cex = 0.85)
+```
+
+```{r extrapolation-gap}
+at_20x <- observed_max * 20
+c(monod = predict(fit_sat, at_20x), power = predict(fit_pow, at_20x))
+predict(fit_pow, at_20x) / predict(fit_sat, at_20x)
+```
+
+At the largest *sampled* area the two models already differ by about 20%; at
+twenty times that area the power model predicts **2.5 times** as many species as
+the saturating one. If you are using a SAR to predict extinction from habitat
+loss, that gap is the answer you report, and it is decided entirely by which
+curve you believe outside your data.
+
+---
+
+## 4. Pattern 3: the sampled window decides the winner
+
+The same sigmoid truth, sampled over four different windows, with the same noise
+and the same candidate models:
+
+```{r window-sweep}
+set.seed(7)
+truth <- function(a) sar_morgan_mercer_flodin(a, d = 250, c = 30, z = 1.4)
+
+sweep <- function(lo, hi) {
+  a <- exp(seq(log(lo), log(hi), length.out = 16))
+  s <- truth(a) * rlnorm(length(a), 0, 0.05)
+  tab <- sar_multifit(a, s,
+                      models = c("power", "monod", "morgan_mercer_flodin"))$table
+  data.frame(
+    window = sprintf("%d-%d", lo, hi),
+    winner = tab$model[1],
+    power = round(tab$delta[tab$model == "power"], 2),
+    monod = round(tab$delta[tab$model == "monod"], 2),
+    mmf = round(tab$delta[tab$model == "morgan_mercer_flodin"], 2)
+  )
+}
+
+do.call(rbind, lapply(list(c(30, 300), c(50, 300), c(30, 3000), c(100, 3000)), 
+                      function(w) sweep(w[1], w[2])))
+```
+
+One generating curve, four windows, four verdicts. The winner flips between
+`monod` and `morgan_mercer_flodin` as the window moves, and a model that looks
+plausible in one row is hopeless in another. Read the `power` column across the
+rows: the same power model is competitive when the window starts at 100
+(`delta` 0.24) and is excluded everywhere the window catches the bend at small
+areas (`delta` 5 to 7). Nothing about the biology changed; only the range of
+areas sampled.
+
+The lesson: **a `delta` is a statement about your sampled window, not about the
+true shape of the relationship.** Record the range of areas next to the winning
+model name, and be suspicious of any published SAR comparison that does not
+report it.
+
+The same trap exists at the other end of the scale. Over a single decade of
+area, the power and logarithmic models are nearly indistinguishable, and the
+semi-log model can win outright:
+
+```{r decade}
+set.seed(11)
+decade_area <- exp(seq(log(1), log(10), length.out = 14))
+decade_S <- sar_power(decade_area, c = 12, z = 0.30) * rlnorm(14, 0, 0.05)
+sar_multifit(decade_area, decade_S,
+             models = c("power", "logarithmic", "monod"))$table[
+               , c("model", "k", "delta", "weight")]
+```
+
+Data built from the Arrhenius power law, and the Gleason semi-log model wins,
+with the true model 1.3 AICc units behind: inside one decade, "richness grows
+linearly with log area" and "richness grows as a power of area" are the same
+statement to within the noise.
+
+---
+
+## 5. Pattern 4: many models, indistinguishable fits
+
+A useful diagnostic, not a model-selection result: count how many models land
+within `delta < 2` of the best.
+
+```{r indistinct}
+mf_all <- sar_multifit(area_p, rich_p)
+tab <- mf_all$table
+cat("models fitted:      ", nrow(tab), "\n")
+cat("models within delta 2:", sum(tab$delta < 2, na.rm = TRUE), "\n")
+cat("weights:             ", paste(round(tab$weight[1:4], 3), collapse = ", "), "...\n")
+```
+
+```{r indistinct-plot, fig.cap = "AICc weights collapse onto a few models; the tail is noise."}
+barplot(tab$weight, names.arg = tab$model, las = 2, cex.names = 0.65,
+        col = ifelse(tab$delta < 2, "firebrick", "grey70"),
+        ylab = "Akaike weight", main = "Akaike weights, power-law world")
+```
+
+If your own data produce a long flat list of `delta` values under 2, the honest
+conclusion is "these data cannot separate these shapes" — not "model 7 is
+best". The package keeps every row visible for exactly that reason.
+
+---
+
+## 6. Using it on your own data
+
+Three steps, and the first one is the only one that can fail silently if you
+skip it.
+
+```{r recipe, eval = FALSE}
+# 1. validate: stops with the offending row numbers, never drops anything
+d <- sar_data(area = my_table$area_km2, species = my_table$richness)
+
+# 2. fit one model, or many
+fit <- sar_fit(d$A, d$S, model = "power")
+coef(fit)["z"]
+
+mf <- sar_multifit(d$A, d$S)            # all 23
+mf$table                                # ranked by AICc
+sar_best(mf)
+
+# 3. look before you trust
+summary(fit)
+plot(mf, log = "xy")                    # all converged curves on one plot
+```
+
+Two things are worth checking on real data:
+
+- **The residuals against area.** `plot(fit, log = "xy")` draws the curve; a
+  systematic bend in the points means the shape is wrong even when `r2` is
+  high.
+- **`z` against the literature.** Island `z` values cluster around 0.2-0.4. A
+  fitted `z` of 0.9 usually means the area unit or the richness column is not
+  what you think it is.
+
+And one thing the package does not do: it never converts area units. `z` is
+scale-free, but `c` is not: the same data measured in hectares and in km2 give
+intercepts that differ by a factor of 100^z, about four-fold at `z = 0.3`. Do
+not compare intercepts across studies.
+
+```{r session, echo = FALSE}
+cat("R", as.character(getRversion()), "| sarforms", as.character(packageVersion("sarforms")), "\n")
+```
