@@ -1,6 +1,8 @@
 # ADR-002: Deterministic multi-start `nls` with bounded parameters, never a single `nls`
 
-**Status:** Accepted
+**Status:** Superseded by [ADR-005](ADR-005-fitting-engine-revision.md). The
+deterministic starts and the per-parameter bounds survive; the "PORT only, never a
+fallback" half of this decision did not survive contact with the 4-parameter models.
 
 ## Context
 

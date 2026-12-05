@@ -1,4 +1,4 @@
-# ADR-004: Which 22 models ship, and what stays out
+# ADR-004: Which 23 models ship, and what stays out
 
 **Status:** Accepted
 
@@ -9,12 +9,13 @@ comparison table noisy and the maintenance burden real. The package must reflect
 the 2016-2026 literature actually uses, not what has ever been proposed.
 
 `docs/LIT_REVIEW.md` records the evidence: a full-text scan of open-access papers
-indexed in Europe PMC (2016-2026) plus the model sets used by the recent methodological
-reviews (Tjorve 2003, 2009; Dengler 2009; Matthews et al. 2019; Carey et al. 2023).
+indexed in Europe PMC (2016-2026: 994 records, 313 parsed, 289 on SARs, 189 fitting
+models) plus the model sets used by the recent methodological reviews (Tjorve 2003,
+2009; Dengler 2009; Matthews et al. 2019; Carey et al. 2023).
 
 ## Decision
 
-Ship the 22 models that are either (a) used in the large majority of empirical papers or
+Ship the 23 models that are either (a) used in the large majority of empirical papers or
 (b) required to reproduce the standard model-comparison tables of the field. Grouped by
 family, matching the file layout in `R/`:
 
@@ -23,7 +24,12 @@ family, matching the file layout in `R/`:
 | `forms-power.R` | linear, power, power_rosenzweig, extended_power_1, extended_power_2, persistence_1, persistence_2 |
 | `forms-logarithmic.R` | logarithmic, kobayashi, generalized_logarithmic |
 | `forms-asymptotic.R` | monod, negative_exponential, asymptotic, rational, lomolino |
-| `forms-sigmoid.R` | logistic, chapman_richards, weibull3, weibull4, morgan_mercer_flodin, gompertz, beta_p |
+| `forms-sigmoid.R` | logistic, he_legendre, chapman_richards, weibull3, weibull4, morgan_mercer_flodin, gompertz, beta_p |
+
+Both `logistic` and `he_legendre` ship because the 2016-2026 literature uses the word
+"logistic" for both forms: Tjorve's common logistic `d / (1 + exp(-z*A + c))` and the
+He-Legendre `d / (c + A^-z)` that the `sars` package also calls a logistic. Dropping
+either one would make a published comparison table unreproducible.
 
 Explicitly out of scope for v1:
 
