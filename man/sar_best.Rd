@@ -13,8 +13,9 @@ sar_best(object)
 A single model name, or \code{NA_character_}.
 }
 \description{
-Returns the model with the lowest AICc (the first row of the
-ranked table), or \code{NA} if no model converged.
+Returns the model with the lowest AICc, which is the first row
+when the table is sorted by AICc (the default) but not necessarily when it
+is sorted by AIC or R2. Returns \code{NA} if no model converged.
 }
 \examples{
 d <- sar_demo()

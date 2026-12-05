@@ -24,8 +24,9 @@ test_that("duplicate area-richness pairs are allowed, not an error", {
 })
 
 test_that("a model needing more parameters than points is rejected", {
-  # beta_p has 4 parameters, so 4 points cannot fit it
-  A <- c(1, 10, 100, 1000)
-  S <- c(5, 20, 50, 80)
-  expect_error(sar_fit(A, S, "beta_p"), "at least 5 points")
+  # beta_p has 4 parameters, so 5 points cannot fit it (n must exceed k + 1)
+  A <- c(1, 10, 100, 1000, 5000)
+  S <- c(5, 20, 50, 80, 95)
+  expect_error(sar_fit(A, S, "beta_p"), "at least 6 points")
+  expect_error(sar_fit(A, S, "beta_p"), "beta_p")
 })

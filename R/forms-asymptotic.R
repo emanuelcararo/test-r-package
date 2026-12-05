@@ -84,10 +84,12 @@ sar_rational <- function(area, c, z, d) {
 
 #' Lomolino (sigmoid, asymptote at the origin of area) species-area relationship
 #'
-#' `S = d / (1 + (c / area)^log(b))`. A sigmoid curve that starts at zero,
-#' has an inflection point and saturates at `d`. Written here in its
-#' numerically stable form: the published `b^log(c/area)` is the same quantity
-#' as `(c/area)^log(b)`.
+#' `S = d / (1 + (c / area)^log(b))`. A sigmoid curve that starts at zero, has an
+#' inflection point and saturates at `d`. Written here in its numerically stable
+#' form: the published `b^log(c/area)` is the same quantity as
+#' `(c/area)^log(b)`. Since `(c/A)^log(b) = c^log(b) * A^-log(b)`, this is the
+#' same family as [sar_morgan_mercer_flodin()] and [sar_he_legendre()]; the
+#' Akaike weights of the three are not independent evidence.
 #'
 #' @inheritParams sar_asymptotic
 #' @param b Shape parameter, positive and not 1; it sets how sharply the curve

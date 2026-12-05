@@ -30,8 +30,13 @@ SAR_QUERY = ('("species-area relationship" OR "species–area relationship" '
              'OR "species–area relationships")')
 
 
-def collect_ids(max_records=400):
-    """Page through Europe PMC and cache the open-access records with a PMCID."""
+def collect_ids(max_records=2000):
+    """Page through Europe PMC and cache the open-access records with a PMCID.
+
+    The review reports two numbers: 994 records match the species-area query in
+    the window (no access filter), and 496 of those are open access with a
+    retrievable full text (the filter this function applies).
+    """
     if os.path.exists(IDS):
         return json.load(open(IDS))
     ids, cursor = [], "*"

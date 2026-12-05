@@ -4,7 +4,9 @@
 # Coerce and validate the area/richness pair, returning the canonical
 # two-column frame sorted by area. `k` is the number of parameters of the model
 # about to be fitted; it sets the minimum sample size.
-.check_sar_data <- function(area, species, k = 1L) {
+# `k` is the number of parameters of the model about to be fitted; it sets the
+# minimum sample size. `model` is only used to make error messages specific.
+.check_sar_data <- function(area, species, k = 1L, model = NULL) {
   if (missing(area) || missing(species)) {
     stop("both `area` and `species` are required", call. = FALSE)
   }
@@ -52,9 +54,10 @@
          "): there is no variation to fit", call. = FALSE)
   }
   n <- length(area)
-  if (n < k + 1L) {
-    stop(sprintf("model needs at least %d points for %d parameters; got %d",
-                 k + 1L, k, n), call. = FALSE)
+  if (n < k + 2L) {
+    stop(sprintf("%sneeds at least %d points for %d parameter%s; got %d",
+                 if (is.null(model)) "the model " else sprintf("model '%s' ", model),
+                 k + 2L, k, if (k == 1L) "" else "s", n), call. = FALSE)
   }
   d <- data.frame(A = as.numeric(area), S = as.numeric(species))
   d[order(d$A), , drop = FALSE]

@@ -63,7 +63,7 @@ papers that actually fit models.
 | power (Arrhenius) | 39.4% | 31.5% | 50.8% | `sar_power` |
 | logarithmic (Gleason) | 9.0% | 7.6% | 13.2% | `sar_logarithmic` |
 | piecewise / breakpoint | 6.6% | 2.1% | 6.9% | **not shipped** (ADR-004) |
-| exponential | 6.2% | 3.1% | 7.9% | `sar_negative_exponential`, `sar_exponential` shape |
+| exponential | 6.2% | 3.1% | 7.9% | not a separate curve from the negative exponential |
 | small-island effect | 5.2% | 4.5% | 7.4% | **not shipped** (ADR-004) |
 | Monod / Michaelis-Menten | 4.5% | 1.4% | 5.3% | `sar_monod` |
 | logistic | 3.5% | 1.0% | 4.8% | `sar_logistic`, `sar_he_legendre` |

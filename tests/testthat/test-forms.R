@@ -91,3 +91,29 @@ test_that("every model in the registry is reachable and self-consistent", {
     for (p in e$params) expect_true(grepl(p, e$formula, fixed = TRUE))
   }
 })
+
+test_that("the three Hill-family sigmoids are the same curve reparameterised", {
+  # lomolino, he_legendre and morgan_mercer_flodin all reduce to d/(1 + c*A^-z).
+  # Documented explicitly, so this test pins the claim the help pages make.
+  A <- c(0.5, 5, 50, 500)
+  mmf <- sar_morgan_mercer_flodin(A, d = 120, c = 30, z = 1.4)
+  # d/(1 + c A^-z) = (d/c)/(1/c + A^-z): d_he = d / c and c_he = 1 / c
+  he <- sar_he_legendre(A, d = 120 / 30, c = 1 / 30, z = 1.4)
+  lom <- sar_lomolino(A, d = 120, b = exp(1.4), c = 30^(1 / 1.4))
+  expect_equal(he, mmf, tolerance = 1e-8)
+  expect_equal(lom, mmf, tolerance = 1e-8)
+})
+
+test_that("AIC matches stats::AIC on an nls fit, so it is on the standard scale", {
+  d <- sar_demo()
+  fit <- sar_fit(d$area, d$species, "monod")
+  entry <- sarforms:::.sar_registry()[["monod"]]
+  fw <- function(area, d_, c_) sarforms:::.sar_eval(entry, area, c(d = d_, c = c_))
+  m <- stats::nls(S ~ fw(A, d, c), data = fit$data,
+                  start = as.list(stats::coef(fit)))
+  expect_equal(fit$aic, stats::AIC(m), tolerance = 1e-8)
+  # AICc is the AIC plus the Burnham-Anderson correction with P = k + 1
+  P <- fit$k + 1
+  expect_equal(fit$aicc, fit$aic + 2 * P * (P + 1) / (fit$n - P - 1),
+               tolerance = 1e-8)
+})

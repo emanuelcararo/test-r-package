@@ -46,9 +46,10 @@ sar_multifit <- function(area, species, models = NULL, sort_by = "AICc") {
 
   fits <- lapply(models, function(m) {
     # a model with more parameters than the data can support is reported, not fitted
-    if (nrow(d) < length(reg[[m]]$params) + 1L) return(NULL)
-    tryCatch(suppressWarnings(sar_fit(d$A, d$S, model = m)),
-             error = function(e) NULL)
+    if (nrow(d) < length(reg[[m]]$params) + 2L) return(NULL)
+    # sar_fit() turns non-convergence into a value; an error escaping from it is a
+    # real bug or a contract violation, so it is NOT swallowed here
+    suppressWarnings(sar_fit(d$A, d$S, model = m))
   })
   names(fits) <- models
 
@@ -57,10 +58,12 @@ sar_multifit <- function(area, species, models = NULL, sort_by = "AICc") {
     if (is.null(f)) {
       return(data.frame(model = m, k = length(reg[[m]]$params), rss = NA_real_,
                         aic = NA_real_, aicc = NA_real_, r2 = NA_real_,
-                        converged = FALSE, stringsAsFactors = FALSE))
+                        converged = FALSE, at_bound = "", stringsAsFactors = FALSE))
     }
     data.frame(model = m, k = f$k, rss = f$rss, aic = f$aic, aicc = f$aicc,
-               r2 = f$r2, converged = f$converged, stringsAsFactors = FALSE)
+               r2 = f$r2, converged = f$converged,
+               at_bound = paste(f$at_bound, collapse = ","),
+               stringsAsFactors = FALSE)
   })
   tab <- do.call(rbind, rows)
 
@@ -80,7 +83,7 @@ sar_multifit <- function(area, species, models = NULL, sort_by = "AICc") {
                 R2 = -tab$r2)
   ord <- order(key, na.last = TRUE)
   tab <- tab[ord, c("model", "k", "rss", "aic", "aicc", "delta", "weight",
-                    "r2", "converged")]
+                    "r2", "converged", "at_bound")]
   rownames(tab) <- NULL
 
   out <- list(table = tab, fits = fits[ord], data = d, sort_by = sort_by)
@@ -90,8 +93,9 @@ sar_multifit <- function(area, species, models = NULL, sort_by = "AICc") {
 
 #' Name the best SAR model in a comparison
 #'
-#' @description Returns the model with the lowest AICc (the first row of the
-#'   ranked table), or `NA` if no model converged.
+#' @description Returns the model with the lowest AICc, which is the first row
+#'   when the table is sorted by AICc (the default) but not necessarily when it
+#'   is sorted by AIC or R2. Returns `NA` if no model converged.
 #' @param object A `sar_multifit` object.
 #' @return A single model name, or `NA_character_`.
 #' @seealso [sar_multifit()]
@@ -126,6 +130,7 @@ print.sar_multifit <- function(x, ...) {
     weight = round(tab$weight, 3),
     R2 = round(tab$r2, 3),
     converged = tab$converged,
+    at_bound = tab$at_bound,
     stringsAsFactors = FALSE
   )
   print(show, row.names = FALSE)

@@ -14,9 +14,10 @@
 #' @section Model functions:
 #' All model functions take a numeric vector of `area` first, then the model's
 #' own parameters, and return a numeric vector the same length. They are
-#' vectorised, do no validation and no fitting: an area of zero returns `NaN`
-#' for the models that need a logarithm, which is the mathematically correct
-#' answer, not an error. Validation lives in [sar_fit()] and [sar_data()].
+#' vectorised, do no validation and no fitting: at `area = 0` the models behave
+#' as their mathematics dictates (`sar_power(0)` is 0, `sar_logarithmic(0)` is
+#' `-Inf`), which is not an error. Validation lives in [sar_fit()] and
+#' [sar_data()].
 #'
 #' @section Units and comparability:
 #' `area` is never converted between units. The power model's exponent `z` is

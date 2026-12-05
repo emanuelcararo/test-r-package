@@ -47,8 +47,11 @@ Explicitly out of scope for v1:
 
 - **Positive:** `sar_multifit()` produces a table comparable, model for model, with the
   standard 20-model comparison in Matthews et al. (2019) plus the 2023 hybrid.
-- **Positive:** every shipped model has at least one empirical use in the 2016-2026
-  sample; nothing is here only for historical completeness.
+- **Positive:** every shipped model has at least one explicit use in the 2016-2026
+  sample, except the generalized logarithmic model (published in 2023) and
+  Chapman-Richards, beta-P and Lomolino, which appear by name in only a handful of
+  papers. Those four stay because the standard 20-model comparison set contains
+  them, and dropping them would make a published table unreproducible.
 - **Negative:** users who want the small-island-effect breakpoint cannot get it here.
 - **Negative:** the extended power and persistence functions are rarely used (1-4% of
   papers) yet carry most of the numerical fragility; they are kept because omitting them

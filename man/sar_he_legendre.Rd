@@ -21,9 +21,12 @@ A numeric vector the same length as \code{area}.
 }
 \description{
 \code{S = d / (c + area^-z)}. A sigmoid that starts at zero and saturates at
-\code{d / c}; the \code{area^-z} term makes it very steep at small areas, which is what
-distinguishes it from the Morgan-Mercer-Flodin form. Known in the \code{sars}
-package as the "heleg" logistic.
+\code{d / c}, very steep at small areas. Note that this is the same mathematical
+family as \code{\link[=sar_morgan_mercer_flodin]{sar_morgan_mercer_flodin()}} and \code{\link[=sar_lomolino]{sar_lomolino()}}, only
+reparameterised: \verb{d/(c + A^-z) = (d/c) / (1 + (1/c) A^-z)}. The separate name
+is kept because the literature cites it separately, but in a comparison table
+the three will fit identically and should never be read as independent
+evidence for "a sigmoid".
 }
 \examples{
 sar_he_legendre(c(1, 10, 100), d = 100, c = 1, z = 1)

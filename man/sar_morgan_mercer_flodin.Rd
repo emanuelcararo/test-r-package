@@ -21,9 +21,11 @@ A numeric vector the same length as \code{area}.
 }
 \description{
 \code{S = d / (1 + c * area^-z)}. A sigmoid with asymptote \code{d} that starts at
-zero and approaches the ceiling hyperbolically. It is the Hill function of
-enzyme kinetics applied to richness, and is more forgiving to fit than the
-He-Legendre form.
+zero and approaches the ceiling hyperbolically: the Hill function of enzyme
+kinetics applied to richness. This is the same curve as
+\code{\link[=sar_he_legendre]{sar_he_legendre()}} and \code{\link[=sar_lomolino]{sar_lomolino()}} under a different parameterisation
+(\verb{d/(1 + c A^-z)} with \code{c = 1/c_he} and \code{d = d_he/c_he}), so all three fit
+identically and their Akaike weights are not independent.
 }
 \examples{
 sar_morgan_mercer_flodin(c(1, 10, 100), d = 100, c = 10, z = 1.5)

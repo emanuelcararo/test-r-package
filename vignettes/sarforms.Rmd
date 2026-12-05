@@ -57,9 +57,9 @@ Read the four curves for what they are, not for what they resemble:
   default model: if it fits, the relationship has one interpretable slope, `z`.
 - **logarithmic** is a straight line in *semi*-log space, so on these axes it
   bends downwards and never saturates.
-- **monod** and the sigmoid **MMF** share the ceiling of 300 and converge to it
-  above about 100. Below that they differ a lot: monod rises early, MMF
-  accelerates through its inflection and arrives late.
+- **monod** and the sigmoid **MMF** both approach the ceiling of 300, monod
+  rising early and MMF accelerating through its inflection to arrive late. They
+  are far apart at small areas and close at large ones.
 
 That last point is the one to carry forward. Two models that agree at large
 areas can disagree completely at small ones, and your sampled range decides
@@ -85,11 +85,10 @@ head(mf_p$table[, c("model", "k", "aicc", "delta", "weight", "r2")], 6)
 plot(mf_p, log = "xy")
 ```
 
-Read the `delta` column, not `r2`. The winner and the runner-up have `r2`
-values that agree to four decimal places, yet a `delta` of almost 3, which is
-past the conventional cut-off of 2 for "no longer supported". The power model
-wins because the data were built from it, and the extra parameter of the
-three-parameter power variants buys almost nothing.
+Read the `delta` column, not `r2`. Models whose `r2` agrees to four decimal
+places can still be separated by a `delta` well past the conventional cut-off
+of 2. The power model wins because the data were built from it, and the extra
+parameter of the three-parameter power variants buys almost nothing.
 
 ```{r power-world-coef}
 fit_p <- sar_fit(area_p, rich_p, "power")
@@ -116,12 +115,12 @@ head(mf_s$table[, c("model", "k", "aicc", "delta", "weight", "r2")], 6)
 ```
 
 Monod wins, which is the reassuring case: the generating model is recovered.
-Now look at the rest of the column. The runner-up is `beta_p`, a four-parameter
-model, only 2.7 units back, and three different three-parameter curves tie with
-each other at 2.9. With 14 noisy points this table cannot separate "a hyperbola"
-from "a beta-P", and it will happily rank six models within 3 units. Recovery of
-the true model on synthetic data is not evidence that the same will happen on
-yours.
+Now look at the rest of the column. Three three-parameter curves - `lomolino`,
+`he_legendre` and `morgan_mercer_flodin` - tie with each other *to five
+decimals*, because they are the same curve in different parameterisations (see
+`?sar_he_legendre`). Their three weights are one family's weight split three
+ways, not three independent votes. Recovery of the true model on synthetic data
+is not evidence that the same will happen on yours.
 
 What the table is genuinely good for is the practical question: does the choice
 change the answer?
@@ -188,11 +187,9 @@ do.call(rbind, lapply(list(c(30, 300), c(50, 300), c(30, 3000), c(100, 3000)),
 
 One generating curve, four windows, four verdicts. The winner flips between
 `monod` and `morgan_mercer_flodin` as the window moves, and a model that looks
-plausible in one row is hopeless in another. Read the `power` column across the
-rows: the same power model is competitive when the window starts at 100
-(`delta` 0.24) and is excluded everywhere the window catches the bend at small
-areas (`delta` 5 to 7). Nothing about the biology changed; only the range of
-areas sampled.
+plausible in one row is hopeless in another. Watch the `power` column: the same
+power model is competitive in one window and excluded (past `delta` 2) in
+another. Nothing about the biology changed; only the range of areas sampled.
 
 The lesson: **a `delta` is a statement about your sampled window, not about the
 true shape of the relationship.** Record the range of areas next to the winning

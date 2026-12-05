@@ -90,12 +90,13 @@ compared in the package's `docs/LIT_REVIEW.md` give power-model `z` in the range
 | `area` contains `NA` | `stop()` naming the offending positions; nothing fitted |
 | `area <= 0` | `stop()`; log-based models cannot take zero/negative area |
 | `length(area) != length(species)` | `stop()` with both lengths in the message |
-| fewer points than parameters + 1 | `stop()` naming the model and the required n |
+| fewer points than parameters + 2 | `stop()` naming the model and the required n |
 | all richness identical | `stop()`; no variance to fit |
 | fewer than 3 distinct areas | `stop()` |
 | `nls` fails for every start | return `converged = FALSE`, coefficients `NA`, and a `warning()`; `sar_multifit()` keeps the row with `NA` AICc rather than dropping it silently |
 | unknown `model` name | `stop()` listing valid names |
-| `n - k - 1 <= 0` for AICc | AICc is `NA`, with `delta`/`weight` computed on the estimable subset |
+| a parameter pinned at a declared bound | fit returned, `at_bound` records it, and a `warning()` says the fit is degenerate |
+| `n - P - 1 <= 0` for AICc (P = k + 1, variance included) | AICc is `NA`, with `delta`/`weight` computed on the estimable subset |
 
 ## Open questions
 

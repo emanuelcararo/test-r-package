@@ -22,9 +22,10 @@ There are three things you can do with the package:
 
 All model functions take a numeric vector of \code{area} first, then the model's
 own parameters, and return a numeric vector the same length. They are
-vectorised, do no validation and no fitting: an area of zero returns \code{NaN}
-for the models that need a logarithm, which is the mathematically correct
-answer, not an error. Validation lives in \code{\link[=sar_fit]{sar_fit()}} and \code{\link[=sar_data]{sar_data()}}.
+vectorised, do no validation and no fitting: at \code{area = 0} the models behave
+as their mathematics dictates (\code{sar_power(0)} is 0, \code{sar_logarithmic(0)} is
+\code{-Inf}), which is not an error. Validation lives in \code{\link[=sar_fit]{sar_fit()}} and
+\code{\link[=sar_data]{sar_data()}}.
 }
 
 \section{Units and comparability}{

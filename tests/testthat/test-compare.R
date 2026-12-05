@@ -4,7 +4,7 @@ test_that("multifit returns one ranked row per model, weights summing to 1", {
   expect_s3_class(mf, "sar_multifit")
   expect_equal(nrow(mf$table), 3)
   expect_equal(names(mf$table),
-               c("model", "k", "rss", "aic", "aicc", "delta", "weight", "r2", "converged"))
+               c("model", "k", "rss", "aic", "aicc", "delta", "weight", "r2", "converged", "at_bound"))
   expect_equal(sum(mf$table$weight), 1)
   # sorted by AICc, best first
   expect_equal(mf$table$aicc, sort(mf$table$aicc))
@@ -35,24 +35,35 @@ test_that("Akaike weights are the standard exp(-delta/2) share", {
   expect_equal(mf$table$weight, w / sum(w))
 })
 
-test_that("sort_by changes the order, not the fits", {
+test_that("sort_by changes the row order, not the weights", {
   d <- sar_demo()
   by_aicc <- sar_multifit(d$area, d$species, models = c("power", "logarithmic", "monod"))
   by_r2 <- sar_multifit(d$area, d$species, models = c("power", "logarithmic", "monod"),
                         sort_by = "R2")
-  expect_equal(by_r2$table$aicc[1], min(by_r2$table$aicc))
+  # sorted by r2, descending
+  expect_true(all(diff(by_r2$table$r2) <= 1e-12))
+  # the ranking by R2 need not agree with AICc, but the numbers must not change
+  expect_equal(sort(by_aicc$table$aicc), sort(by_r2$table$aicc))
   expect_equal(sort(by_aicc$table$model), sort(by_r2$table$model))
+  # sar_best still means "lowest AICc", wherever that row sits
+  expect_equal(sar_best(by_r2), by_aicc$table$model[1])
   expect_error(sar_multifit(d$area, d$species, sort_by = "BIC"), "arg")
 })
 
-test_that("a model with too many parameters is reported, not dropped", {
-  A <- c(1, 10, 100, 1000)
-  S <- c(5, 20, 50, 80)
+test_that("models that cannot be fitted get an NA row, and weights skip them", {
+  A <- c(1, 10, 100, 1000, 5000)    # 5 points
+  S <- c(5, 20, 50, 80, 95)
   mf <- sar_multifit(A, S, models = c("power", "beta_p"))
   expect_equal(nrow(mf$table), 2)
   bp <- mf$table[mf$table$model == "beta_p", ]
   expect_false(bp$converged)
   expect_true(is.na(bp$aicc))
+  expect_true(is.na(bp$weight))
+  # delta and weight are computed on the one estimable model
+  pw <- mf$table[mf$table$model == "power", ]
+  expect_true(pw$converged)
+  expect_equal(pw$delta, 0)
+  expect_equal(pw$weight, 1)
 })
 
 test_that("unknown model names are rejected", {

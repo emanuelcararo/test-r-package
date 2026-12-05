@@ -21,10 +21,12 @@ bends at the inflection point. Values above 1 give a sigmoid rise.}
 A numeric vector the same length as \code{area}.
 }
 \description{
-\code{S = d / (1 + (c / area)^log(b))}. A sigmoid curve that starts at zero,
-has an inflection point and saturates at \code{d}. Written here in its
-numerically stable form: the published \code{b^log(c/area)} is the same quantity
-as \code{(c/area)^log(b)}.
+\code{S = d / (1 + (c / area)^log(b))}. A sigmoid curve that starts at zero, has an
+inflection point and saturates at \code{d}. Written here in its numerically stable
+form: the published \code{b^log(c/area)} is the same quantity as
+\code{(c/area)^log(b)}. Since \code{(c/A)^log(b) = c^log(b) * A^-log(b)}, this is the
+same family as \code{\link[=sar_morgan_mercer_flodin]{sar_morgan_mercer_flodin()}} and \code{\link[=sar_he_legendre]{sar_he_legendre()}}; the
+Akaike weights of the three are not independent evidence.
 }
 \examples{
 sar_lomolino(c(1, 10, 100), d = 100, b = 3, c = 10)

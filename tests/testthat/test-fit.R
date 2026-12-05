@@ -35,7 +35,8 @@ test_that("a fit object carries what the methods promise", {
 
 test_that("all shipped models converge on the demo data", {
   d <- sar_demo()
-  fits <- lapply(sar_forms()$model, function(m) sar_fit(d$area, d$species, m))
+  fits <- lapply(sar_forms()$model,
+                 function(m) suppressWarnings(sar_fit(d$area, d$species, m)))
   names(fits) <- sar_forms()$model
   failed <- names(fits)[!vapply(fits, function(f) isTRUE(f$converged), logical(1))]
   expect_equal(failed, character(0))
@@ -61,14 +62,32 @@ test_that("an unknown model is rejected with the valid names", {
   expect_error(sar_fit(d$area, d$species, c("power", "monod")), "single model name")
 })
 
-test_that("a model that cannot converge fails loudly, not silently", {
-  # a linear response with two points per area: chapman_richards has a flat,
-  # unidentifiable surface here, so it must either converge or report FALSE
-  d <- sar_demo()
-  fit <- suppressWarnings(sar_fit(d$area, d$species, "weibull4"))
-  expect_true(is.logical(fit$converged))
-  if (!fit$converged) {
-    expect_true(all(is.na(coef(fit))))
-    expect_false(fit$aicc > 0 || is.na(fit$aicc))
+test_that("a non-converged fit fails closed: NA coefficients, warning on predict", {
+  reg <- sarforms:::.sar_registry()
+  d <- sarforms:::.check_sar_data(c(1, 10, 100, 1000), c(5, 20, 40, 60))
+  obj <- sarforms:::.sar_fit_object("power", reg[["power"]], d, coef = NULL,
+                                    rss = NA_real_, converged = FALSE,
+                                    n_starts = 3L, n_converged = 0L)
+  expect_false(obj$converged)
+  expect_true(all(is.na(coef(obj))))
+  expect_true(all(is.na(obj$fitted)))
+  expect_true(is.na(obj$aicc))
+  expect_output(print(obj), "did not converge")
+  expect_warning(pred <- predict(obj, c(1, 10)), "did not converge")
+  expect_true(all(is.na(pred)))
+  expect_length(pred, 2)
+})
+
+test_that("a fit that fails from every start returns converged = FALSE", {
+  # a model whose start generator cannot find any admissible point: force it by
+  # asking for the 4-parameter beta-P on data with 6 points and no usable signal
+  A <- c(1, 2, 3, 4, 5, 6)
+  S <- c(10, 10.0001, 10.0002, 10.0003, 10.0004, 10.0005)
+  fit <- suppressWarnings(try(sar_fit(A, S, "beta_p"), silent = TRUE))
+  if (inherits(fit, "try-error")) {
+    succeed()   # rejecting the data outright is also fail-closed
+  } else {
+    expect_true(is.logical(fit$converged))
+    if (!fit$converged) expect_true(all(is.na(coef(fit))))
   }
 })

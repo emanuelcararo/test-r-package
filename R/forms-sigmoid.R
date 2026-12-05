@@ -26,9 +26,12 @@ sar_logistic <- function(area, d, c, z) {
 #' He-Legendre species-area relationship
 #'
 #' `S = d / (c + area^-z)`. A sigmoid that starts at zero and saturates at
-#' `d / c`; the `area^-z` term makes it very steep at small areas, which is what
-#' distinguishes it from the Morgan-Mercer-Flodin form. Known in the `sars`
-#' package as the "heleg" logistic.
+#' `d / c`, very steep at small areas. Note that this is the same mathematical
+#' family as [sar_morgan_mercer_flodin()] and [sar_lomolino()], only
+#' reparameterised: `d/(c + A^-z) = (d/c) / (1 + (1/c) A^-z)`. The separate name
+#' is kept because the literature cites it separately, but in a comparison table
+#' the three will fit identically and should never be read as independent
+#' evidence for "a sigmoid".
 #'
 #' @inheritParams sar_logistic
 #' @return A numeric vector the same length as `area`.
@@ -102,9 +105,11 @@ sar_weibull4 <- function(area, d, c, z, f) {
 #' Morgan-Mercer-Flodin (Hill) species-area relationship
 #'
 #' `S = d / (1 + c * area^-z)`. A sigmoid with asymptote `d` that starts at
-#' zero and approaches the ceiling hyperbolically. It is the Hill function of
-#' enzyme kinetics applied to richness, and is more forgiving to fit than the
-#' He-Legendre form.
+#' zero and approaches the ceiling hyperbolically: the Hill function of enzyme
+#' kinetics applied to richness. This is the same curve as
+#' [sar_he_legendre()] and [sar_lomolino()] under a different parameterisation
+#' (`d/(1 + c A^-z)` with `c = 1/c_he` and `d = d_he/c_he`), so all three fit
+#' identically and their Akaike weights are not independent.
 #'
 #' @inheritParams sar_he_legendre
 #' @return A numeric vector the same length as `area`.
