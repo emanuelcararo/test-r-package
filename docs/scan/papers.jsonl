@@ -1,0 +1,496 @@
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC10006419", "year": "2023"}
+{"chars": 51991, "doc": {"linear": 1, "power": 3}, "fits": false, "n_paras": 67, "para": {"power": 2}, "pmcid": "PMC10006988", "relevant": true, "year": "2023"}
+{"chars": 46335, "doc": {"logarithmic": 4}, "fits": true, "n_paras": 51, "para": {"logarithmic": 1}, "pmcid": "PMC10030592", "relevant": true, "year": "2023"}
+{"chars": 82838, "doc": {"linear": 3, "power": 2}, "fits": true, "n_paras": 101, "para": {"linear": 1, "power": 1}, "pmcid": "PMC10055094", "relevant": true, "year": "2023"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC10077913", "year": "2022"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC10087955", "year": "2022"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC10102069", "year": "2023"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC10104574", "year": "2023"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC10113303", "year": "2023"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC10121319", "year": "2023"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC10225854", "year": "2023"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC10255592", "year": "2023"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC10266011", "year": "2023"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC10266978", "year": "2023"}
+{"chars": 43197, "doc": {"power": 1, "small_island_effect": 2}, "fits": true, "n_paras": 78, "para": {"power": 1, "small_island_effect": 1}, "pmcid": "PMC10269671", "relevant": true, "year": "2023"}
+{"chars": 53599, "doc": {"linear": 1}, "fits": false, "n_paras": 66, "para": {}, "pmcid": "PMC10269867", "relevant": true, "year": "2023"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC10308806", "year": "2023"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC10311084", "year": "2023"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC10337920", "year": "2023"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC10380601", "year": "2023"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC10427826", "year": "2023"}
+{"pmcid": "PMC10451379", "relevant": false, "year": "2023"}
+{"chars": 41672, "doc": {"linear": 5, "power": 5}, "fits": true, "n_paras": 56, "para": {"linear": 1, "power": 4}, "pmcid": "PMC10451700", "relevant": true, "year": "2023"}
+{"chars": 39230, "doc": {"linear": 5, "power": 1}, "fits": true, "n_paras": 49, "para": {}, "pmcid": "PMC10523074", "relevant": true, "year": "2023"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC10532219", "year": "2023"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC10536499", "year": "2023"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC10541867", "year": "2023"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC10550228", "year": "2023"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC10562324", "year": "2023"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC10562354", "year": "2023"}
+{"chars": 64434, "doc": {"linear": 15}, "fits": true, "n_paras": 100, "para": {}, "pmcid": "PMC10584679", "relevant": true, "year": "2023"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC10607853", "year": "2023"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC10629635", "year": "2023"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC10642818", "year": "2023"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC10690794", "year": "2023"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC10702493", "year": "2023"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC10716433", "year": "2023"}
+{"chars": 33046, "doc": {"weibull": 9}, "fits": true, "n_paras": 62, "para": {}, "pmcid": "PMC10769858", "relevant": true, "year": "2024"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC10774474", "year": "2024"}
+{"chars": 24228, "doc": {"beta_p": 2, "chapman_richards": 3, "gompertz": 3, "kobayashi": 3, "logarithmic": 1, "monod": 3, "negative_exponential": 3, "power": 17, "weibull": 6}, "fits": true, "n_paras": 44, "para": {"logarithmic": 1, "power": 6}, "pmcid": "PMC10780309", "relevant": true, "year": "2023"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC10811735", "year": "2024"}
+{"chars": 47650, "doc": {"power": 1}, "fits": true, "n_paras": 69, "para": {"power": 1}, "pmcid": "PMC10816216", "relevant": true, "year": "2024"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC10848568", "year": "2023"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC10851295", "year": "2024"}
+{"chars": 41480, "doc": {"linear": 1, "power": 1}, "fits": true, "n_paras": 46, "para": {"power": 1}, "pmcid": "PMC10880136", "relevant": true, "year": "2024"}
+{"chars": 35194, "doc": {}, "fits": false, "n_paras": 90, "para": {}, "pmcid": "PMC10880993", "relevant": true, "year": "2024"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC10882960", "year": "2024"}
+{"chars": 26109, "doc": {"linear": 3}, "fits": true, "n_paras": 43, "para": {}, "pmcid": "PMC10885980", "relevant": true, "year": "2024"}
+{"chars": 25996, "doc": {"linear": 2, "power": 1}, "fits": true, "n_paras": 47, "para": {"power": 1}, "pmcid": "PMC10892890", "relevant": true, "year": "2024"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC10913029", "year": "2024"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC10937366", "year": "2024"}
+{"chars": 41945, "doc": {"linear": 4}, "fits": true, "n_paras": 51, "para": {}, "pmcid": "PMC10946509", "relevant": true, "year": "2023"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC10969383", "year": "2024"}
+{"chars": 27285, "doc": {"linear": 5}, "fits": true, "n_paras": 28, "para": {}, "pmcid": "PMC10989968", "relevant": true, "year": "2023"}
+{"chars": 46668, "doc": {"logarithmic": 3, "power": 11}, "fits": true, "n_paras": 52, "para": {"logarithmic": 1, "power": 6}, "pmcid": "PMC11013591", "relevant": true, "year": "2024"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC11019122", "year": "2024"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC11061542", "year": "2024"}
+{"chars": 36105, "doc": {}, "fits": true, "n_paras": 55, "para": {}, "pmcid": "PMC11070637", "relevant": true, "year": "2024"}
+{"chars": 53854, "doc": {"power": 1}, "fits": true, "n_paras": 88, "para": {}, "pmcid": "PMC11111688", "relevant": true, "year": "2024"}
+{"chars": 33961, "doc": {"kobayashi": 1, "piecewise_breakpoint": 3}, "fits": false, "n_paras": 39, "para": {"kobayashi": 1}, "pmcid": "PMC11128831", "relevant": true, "year": "2024"}
+{"chars": 52666, "doc": {"piecewise_breakpoint": 1}, "fits": false, "n_paras": 84, "para": {}, "pmcid": "PMC11137864", "relevant": true, "year": "2024"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC11139973", "year": "2024"}
+{"chars": 34687, "doc": {"exponential": 3, "linear": 3, "logarithmic": 2, "piecewise_breakpoint": 7, "power": 3, "small_island_effect": 4}, "fits": true, "n_paras": 53, "para": {"exponential": 3, "logarithmic": 1, "piecewise_breakpoint": 1, "power": 3, "small_island_effect": 2}, "pmcid": "PMC11171295", "relevant": true, "year": "2024"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC11199848", "year": "2024"}
+{"chars": 40894, "doc": {"linear": 4}, "fits": false, "n_paras": 44, "para": {"linear": 1}, "pmcid": "PMC11205797", "relevant": true, "year": "2024"}
+{"chars": 14038, "doc": {"linear": 1, "power": 15}, "fits": true, "n_paras": 33, "para": {"power": 3}, "pmcid": "PMC11229225", "relevant": true, "year": "2024"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC11233703", "year": "2024"}
+{"chars": 55111, "doc": {"linear": 1, "power": 7}, "fits": true, "n_paras": 71, "para": {"linear": 1, "power": 4}, "pmcid": "PMC11236461", "relevant": true, "year": "2024"}
+{"chars": 67626, "doc": {"linear": 4}, "fits": false, "n_paras": 74, "para": {}, "pmcid": "PMC11250399", "relevant": true, "year": "2024"}
+{"chars": 54578, "doc": {"exponential": 3, "linear": 2, "power": 1}, "fits": false, "n_paras": 50, "para": {}, "pmcid": "PMC11253425", "relevant": true, "year": "2024"}
+{"chars": 39160, "doc": {"linear": 3}, "fits": false, "n_paras": 51, "para": {}, "pmcid": "PMC11260581", "relevant": true, "year": "2024"}
+{"chars": 56319, "doc": {}, "fits": false, "n_paras": 70, "para": {}, "pmcid": "PMC11285758", "relevant": true, "year": "2024"}
+{"chars": 60749, "doc": {}, "fits": true, "n_paras": 73, "para": {}, "pmcid": "PMC11306107", "relevant": true, "year": "2024"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC11309940", "year": "2024"}
+{"chars": 57933, "doc": {"linear": 1, "power": 17}, "fits": true, "n_paras": 102, "para": {"power": 1}, "pmcid": "PMC11331108", "relevant": true, "year": null}
+{"chars": 27655, "doc": {"linear": 1}, "fits": false, "n_paras": 48, "para": {}, "pmcid": "PMC11332003", "relevant": true, "year": "2024"}
+{"chars": 25936, "doc": {}, "fits": false, "n_paras": 32, "para": {}, "pmcid": "PMC11332164", "relevant": true, "year": "2024"}
+{"chars": 34700, "doc": {"linear": 1}, "fits": true, "n_paras": 41, "para": {}, "pmcid": "PMC11336678", "relevant": true, "year": "2024"}
+{"chars": 46310, "doc": {"linear": 2}, "fits": false, "n_paras": 156, "para": {}, "pmcid": "PMC11354425", "relevant": true, "year": "2024"}
+{"chars": 38498, "doc": {"piecewise_breakpoint": 1}, "fits": false, "n_paras": 99, "para": {}, "pmcid": "PMC11360409", "relevant": true, "year": "2024"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC11374697", "year": "2024"}
+{"chars": 19510, "doc": {}, "fits": false, "n_paras": 30, "para": {}, "pmcid": "PMC11390623", "relevant": true, "year": "2024"}
+{"chars": 52571, "doc": {"power": 1, "small_island_effect": 11}, "fits": true, "n_paras": 62, "para": {"power": 1, "small_island_effect": 6}, "pmcid": "PMC11397202", "relevant": true, "year": "2024"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC11403146", "year": "2024"}
+{"chars": 73467, "doc": {"linear": 3}, "fits": true, "n_paras": 315, "para": {"linear": 2}, "pmcid": "PMC11412521", "relevant": true, "year": "2024"}
+{"chars": 88979, "doc": {"linear": 2, "monod": 1, "negative_exponential": 1, "persistence": 2, "power": 4}, "fits": true, "n_paras": 332, "para": {"linear": 1, "power": 1}, "pmcid": "PMC11451986", "relevant": true, "year": "2024"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC11471977", "year": "2024"}
+{"pmcid": "PMC11473790", "relevant": false, "year": "2024"}
+{"chars": 40040, "doc": {"linear": 4}, "fits": true, "n_paras": 52, "para": {}, "pmcid": "PMC11489210", "relevant": true, "year": "2024"}
+{"chars": 40697, "doc": {"logistic": 3}, "fits": true, "n_paras": 55, "para": {}, "pmcid": "PMC11493414", "relevant": true, "year": "2024"}
+{"chars": 37762, "doc": {"linear": 2, "power": 6}, "fits": true, "n_paras": 44, "para": {"power": 1}, "pmcid": "PMC11494365", "relevant": true, "year": "2024"}
+{"chars": 37299, "doc": {}, "fits": true, "n_paras": 49, "para": {}, "pmcid": "PMC11495398", "relevant": true, "year": "2024"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC11503024", "year": "2024"}
+{"chars": 52952, "doc": {"linear": 4, "power": 1}, "fits": false, "n_paras": 86, "para": {"linear": 1}, "pmcid": "PMC11508214", "relevant": true, "year": "2024"}
+{"pmcid": "PMC11522916", "relevant": false, "year": "2024"}
+{"chars": 56067, "doc": {"linear": 3}, "fits": true, "n_paras": 75, "para": {}, "pmcid": "PMC11545329", "relevant": true, "year": "2024"}
+{"chars": 43172, "doc": {"power": 1}, "fits": false, "n_paras": 43, "para": {}, "pmcid": "PMC11558851", "relevant": true, "year": "2024"}
+{"pmcid": "PMC11581785", "relevant": false, "year": "2024"}
+{"chars": 29960, "doc": {}, "fits": false, "n_paras": 44, "para": {}, "pmcid": "PMC11582706", "relevant": true, "year": "2024"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC11588980", "year": "2024"}
+{"chars": 41059, "doc": {"linear": 5}, "fits": true, "n_paras": 47, "para": {}, "pmcid": "PMC11602670", "relevant": true, "year": "2024"}
+{"chars": 35247, "doc": {}, "fits": false, "n_paras": 48, "para": {}, "pmcid": "PMC11632528", "relevant": true, "year": "2024"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC11645464", "year": "2024"}
+{"chars": 40589, "doc": {}, "fits": false, "n_paras": 48, "para": {}, "pmcid": "PMC11650751", "relevant": true, "year": "2024"}
+{"chars": 33155, "doc": {"linear": 3}, "fits": false, "n_paras": 54, "para": {}, "pmcid": "PMC11653732", "relevant": true, "year": "2024"}
+{"chars": 50635, "doc": {}, "fits": false, "n_paras": 66, "para": {}, "pmcid": "PMC11667647", "relevant": true, "year": "2024"}
+{"chars": 45428, "doc": {"linear": 6, "piecewise_breakpoint": 7, "small_island_effect": 10}, "fits": true, "n_paras": 45, "para": {"linear": 1, "piecewise_breakpoint": 1, "small_island_effect": 2}, "pmcid": "PMC11678406", "relevant": true, "year": "2024"}
+{"chars": 52164, "doc": {"linear": 2}, "fits": true, "n_paras": 66, "para": {}, "pmcid": "PMC11729212", "relevant": true, "year": "2025"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC11780220", "year": "2025"}
+{"chars": 47686, "doc": {}, "fits": false, "n_paras": 67, "para": {}, "pmcid": "PMC11785745", "relevant": true, "year": "2025"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC11790213", "year": "2025"}
+{"chars": 39929, "doc": {"linear": 3}, "fits": true, "n_paras": 40, "para": {}, "pmcid": "PMC11793984", "relevant": true, "year": "2025"}
+{"chars": 57003, "doc": {}, "fits": true, "n_paras": 51, "para": {}, "pmcid": "PMC11815339", "relevant": true, "year": "2025"}
+{"chars": 23302, "doc": {"power": 1}, "fits": false, "n_paras": 32, "para": {"power": 1}, "pmcid": "PMC11819712", "relevant": true, "year": "2025"}
+{"pmcid": "PMC11831202", "relevant": false, "year": "2025"}
+{"chars": 72496, "doc": {}, "fits": true, "n_paras": 83, "para": {}, "pmcid": "PMC11842713", "relevant": true, "year": "2025"}
+{"chars": 50679, "doc": {"linear": 4}, "fits": true, "n_paras": 52, "para": {}, "pmcid": "PMC11852107", "relevant": true, "year": "2025"}
+{"pmcid": "PMC11873572", "relevant": false, "year": "2025"}
+{"chars": 26565, "doc": {"linear": 1, "piecewise_breakpoint": 1}, "fits": false, "n_paras": 46, "para": {}, "pmcid": "PMC11879625", "relevant": true, "year": "2025"}
+{"chars": 62355, "doc": {}, "fits": false, "n_paras": 114, "para": {}, "pmcid": "PMC11895723", "relevant": true, "year": "2023"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC11895752", "year": "2023"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC11895756", "year": "2023"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC11895757", "year": "2024"}
+{"chars": 43287, "doc": {}, "fits": true, "n_paras": 67, "para": {}, "pmcid": "PMC11895758", "relevant": true, "year": "2023"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC11897014", "year": "2025"}
+{"chars": 34437, "doc": {"linear": 3, "logarithmic": 3}, "fits": true, "n_paras": 45, "para": {"logarithmic": 1}, "pmcid": "PMC11904311", "relevant": true, "year": "2025"}
+{"chars": 53005, "doc": {}, "fits": false, "n_paras": 76, "para": {}, "pmcid": "PMC11921345", "relevant": true, "year": "2025"}
+{"chars": 46292, "doc": {"linear": 1, "power": 8}, "fits": true, "n_paras": 48, "para": {"linear": 1, "power": 3}, "pmcid": "PMC11929794", "relevant": true, "year": "2025"}
+{"chars": 31081, "doc": {"gompertz": 2, "linear": 1, "logarithmic": 1, "monod": 2, "power": 12}, "fits": true, "n_paras": 50, "para": {"gompertz": 1, "linear": 1, "logarithmic": 1, "monod": 1, "power": 8}, "pmcid": "PMC11944932", "relevant": true, "year": "2025"}
+{"chars": 42068, "doc": {"linear": 4, "power": 2}, "fits": true, "n_paras": 76, "para": {}, "pmcid": "PMC11949570", "relevant": true, "year": "2025"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC11959345", "year": "2025"}
+{"chars": 49344, "doc": {"linear": 9, "power": 2}, "fits": true, "n_paras": 36, "para": {"power": 1}, "pmcid": "PMC11963758", "relevant": true, "year": "2025"}
+{"chars": 46196, "doc": {}, "fits": true, "n_paras": 51, "para": {}, "pmcid": "PMC11975628", "relevant": true, "year": "2025"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC11982702", "year": "2025"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC12000683", "year": "2025"}
+{"chars": 45468, "doc": {"linear": 1, "power": 4}, "fits": true, "n_paras": 53, "para": {"linear": 1, "power": 3}, "pmcid": "PMC12002258", "relevant": true, "year": "2025"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC12018535", "year": "2025"}
+{"chars": 32913, "doc": {"logarithmic": 2, "logistic": 5, "power": 15}, "fits": true, "n_paras": 47, "para": {"logarithmic": 1, "logistic": 3, "power": 8}, "pmcid": "PMC12025100", "relevant": true, "year": "2025"}
+{"chars": 76416, "doc": {"linear": 2, "power": 6, "weibull": 4}, "fits": true, "n_paras": 49, "para": {"linear": 2, "power": 5, "weibull": 2}, "pmcid": "PMC12041200", "relevant": true, "year": "2025"}
+{"chars": 59010, "doc": {"exponential": 2, "power": 24, "weibull": 4}, "fits": true, "n_paras": 63, "para": {}, "pmcid": "PMC12041394", "relevant": true, "year": "2025"}
+{"chars": 6923, "doc": {}, "fits": false, "n_paras": 10, "para": {}, "pmcid": "PMC12067234", "relevant": true, "year": "2025"}
+{"chars": 56121, "doc": {"linear": 1}, "fits": true, "n_paras": 77, "para": {}, "pmcid": "PMC12085322", "relevant": true, "year": "2025"}
+{"chars": 29013, "doc": {"linear": 3}, "fits": false, "n_paras": 36, "para": {}, "pmcid": "PMC12109526", "relevant": true, "year": "2025"}
+{"chars": 80907, "doc": {"linear": 2, "power": 2}, "fits": true, "n_paras": 80, "para": {"linear": 1, "power": 1}, "pmcid": "PMC12111245", "relevant": true, "year": "2025"}
+{"chars": 39045, "doc": {}, "fits": true, "n_paras": 45, "para": {}, "pmcid": "PMC12133222", "relevant": true, "year": "2025"}
+{"chars": 39547, "doc": {}, "fits": false, "n_paras": 51, "para": {}, "pmcid": "PMC12133648", "relevant": true, "year": "2025"}
+{"chars": 33478, "doc": {"linear": 9}, "fits": true, "n_paras": 57, "para": {}, "pmcid": "PMC12152593", "relevant": true, "year": "2025"}
+{"chars": 37561, "doc": {"linear": 1}, "fits": false, "n_paras": 31, "para": {"linear": 1}, "pmcid": "PMC12157771", "relevant": true, "year": "2025"}
+{"chars": 63981, "doc": {}, "fits": false, "n_paras": 91, "para": {}, "pmcid": "PMC12173714", "relevant": true, "year": "2025"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC12176628", "year": "2025"}
+{"chars": 45466, "doc": {"linear": 2, "monod": 1, "power": 2}, "fits": true, "n_paras": 46, "para": {"power": 1}, "pmcid": "PMC12203064", "relevant": true, "year": "2025"}
+{"chars": 50067, "doc": {}, "fits": false, "n_paras": 75, "para": {}, "pmcid": "PMC12222933", "relevant": true, "year": "2025"}
+{"pmcid": "PMC12306149", "relevant": false, "year": "2025"}
+{"chars": 28675, "doc": {"linear": 1, "power": 7}, "fits": false, "n_paras": 44, "para": {"linear": 1, "power": 5}, "pmcid": "PMC12309653", "relevant": true, "year": "2025"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC12311035", "year": "2025"}
+{"chars": 62859, "doc": {"linear": 4}, "fits": false, "n_paras": 64, "para": {}, "pmcid": "PMC12326062", "relevant": true, "year": "2025"}
+{"chars": 34530, "doc": {}, "fits": false, "n_paras": 36, "para": {}, "pmcid": "PMC12337340", "relevant": true, "year": "2025"}
+{"chars": 43430, "doc": {"exponential": 4, "extended_power": 5, "gompertz": 3, "kobayashi": 8, "linear": 1, "logarithmic": 2, "monod": 8, "negative_exponential": 8, "persistence": 4, "power": 36, "small_island_effect": 2, "weibull": 5}, "fits": true, "n_paras": 56, "para": {"exponential": 3, "extended_power": 1, "gompertz": 1, "kobayashi": 4, "logarithmic": 2, "monod": 5, "negative_exponential": 4, "power": 12, "small_island_effect": 2, "weibull": 1}, "pmcid": "PMC12339419", "relevant": true, "year": "2025"}
+{"chars": 80895, "doc": {"linear": 1}, "fits": false, "n_paras": 83, "para": {}, "pmcid": "PMC12342869", "relevant": true, "year": "2025"}
+{"chars": 36722, "doc": {}, "fits": false, "n_paras": 40, "para": {}, "pmcid": "PMC12346262", "relevant": true, "year": "2025"}
+{"chars": 36826, "doc": {"power": 6}, "fits": true, "n_paras": 46, "para": {"power": 1}, "pmcid": "PMC12358694", "relevant": true, "year": "2025"}
+{"chars": 44426, "doc": {}, "fits": true, "n_paras": 53, "para": {}, "pmcid": "PMC12368041", "relevant": true, "year": "2025"}
+{"pmcid": "PMC12376959", "relevant": false, "year": "2025"}
+{"chars": 13742, "doc": {"power": 1}, "fits": false, "n_paras": 21, "para": {"power": 1}, "pmcid": "PMC12379566", "relevant": true, "year": "2025"}
+{"chars": 46958, "doc": {}, "fits": false, "n_paras": 137, "para": {}, "pmcid": "PMC12380482", "relevant": true, "year": "2025"}
+{"pmcid": "PMC12453613", "relevant": false, "year": "2025"}
+{"chars": 44233, "doc": {"linear": 1}, "fits": false, "n_paras": 36, "para": {}, "pmcid": "PMC12456179", "relevant": true, "year": "2025"}
+{"chars": 99657, "doc": {"weibull": 1}, "fits": true, "n_paras": 350, "para": {}, "pmcid": "PMC12463215", "relevant": true, "year": "2025"}
+{"chars": 82851, "doc": {}, "fits": true, "n_paras": 81, "para": {}, "pmcid": "PMC12491505", "relevant": true, "year": "2025"}
+{"chars": 41738, "doc": {"linear": 1, "persistence": 2, "piecewise_breakpoint": 6, "power": 22, "rational": 10}, "fits": true, "n_paras": 72, "para": {"persistence": 1, "power": 2, "rational": 2}, "pmcid": "PMC12498083", "relevant": true, "year": "2025"}
+{"chars": 53046, "doc": {}, "fits": true, "n_paras": 56, "para": {}, "pmcid": "PMC12516127", "relevant": true, "year": "2025"}
+{"chars": 41183, "doc": {"linear": 4, "logarithmic": 1, "power": 30}, "fits": true, "n_paras": 69, "para": {"logarithmic": 1, "power": 7}, "pmcid": "PMC12525544", "relevant": true, "year": "2025"}
+{"chars": 34351, "doc": {"linear": 2}, "fits": true, "n_paras": 48, "para": {}, "pmcid": "PMC12527586", "relevant": true, "year": "2025"}
+{"chars": 51682, "doc": {}, "fits": true, "n_paras": 78, "para": {}, "pmcid": "PMC12546602", "relevant": true, "year": "2025"}
+{"chars": 27401, "doc": {"linear": 2}, "fits": true, "n_paras": 43, "para": {}, "pmcid": "PMC12547095", "relevant": true, "year": "2025"}
+{"chars": 46016, "doc": {"linear": 1, "piecewise_breakpoint": 17}, "fits": true, "n_paras": 53, "para": {}, "pmcid": "PMC12559317", "relevant": true, "year": "2025"}
+{"chars": 54549, "doc": {"linear": 1}, "fits": true, "n_paras": 104, "para": {}, "pmcid": "PMC12571284", "relevant": true, "year": "2025"}
+{"pmcid": "PMC12579923", "relevant": false, "year": "2025"}
+{"pmcid": "PMC12579928", "relevant": false, "year": "2025"}
+{"chars": 46143, "doc": {}, "fits": true, "n_paras": 70, "para": {}, "pmcid": "PMC12589859", "relevant": true, "year": "2025"}
+{"chars": 40193, "doc": {"asymptotic_regression": 4, "linear": 9}, "fits": true, "n_paras": 63, "para": {"asymptotic_regression": 3, "linear": 3}, "pmcid": "PMC12591219", "relevant": true, "year": "2025"}
+{"chars": 60426, "doc": {"linear": 1}, "fits": false, "n_paras": 71, "para": {"linear": 1}, "pmcid": "PMC12595595", "relevant": true, "year": "2025"}
+{"chars": 58110, "doc": {"linear": 10, "power": 1}, "fits": true, "n_paras": 54, "para": {"linear": 4, "power": 1}, "pmcid": "PMC12596279", "relevant": true, "year": "2025"}
+{"chars": 34875, "doc": {}, "fits": true, "n_paras": 83, "para": {}, "pmcid": "PMC12612849", "relevant": true, "year": "2025"}
+{"chars": 38233, "doc": {"linear": 1, "piecewise_breakpoint": 1}, "fits": false, "n_paras": 63, "para": {}, "pmcid": "PMC12627806", "relevant": true, "year": "2025"}
+{"pmcid": "PMC12628290", "relevant": false, "year": "2025"}
+{"chars": 52671, "doc": {"power": 1}, "fits": true, "n_paras": 56, "para": {"power": 1}, "pmcid": "PMC12630304", "relevant": true, "year": "2025"}
+{"chars": 49088, "doc": {}, "fits": false, "n_paras": 72, "para": {}, "pmcid": "PMC12637374", "relevant": true, "year": "2025"}
+{"pmcid": "PMC12640883", "relevant": false, "year": "2025"}
+{"chars": 48214, "doc": {"linear": 1, "logistic": 5, "power": 4}, "fits": true, "n_paras": 74, "para": {}, "pmcid": "PMC12679677", "relevant": true, "year": "2025"}
+{"chars": 48966, "doc": {"linear": 1}, "fits": true, "n_paras": 82, "para": {}, "pmcid": "PMC12685113", "relevant": true, "year": "2025"}
+{"chars": 34070, "doc": {"linear": 1, "logarithmic": 1}, "fits": true, "n_paras": 71, "para": {"logarithmic": 1}, "pmcid": "PMC12690377", "relevant": true, "year": "2025"}
+{"chars": 37206, "doc": {"linear": 6}, "fits": true, "n_paras": 54, "para": {}, "pmcid": "PMC12742391", "relevant": true, "year": "2025"}
+{"chars": 35013, "doc": {"linear": 2, "power": 7}, "fits": true, "n_paras": 61, "para": {"power": 2}, "pmcid": "PMC12755187", "relevant": true, "year": "2026"}
+{"chars": 143144, "doc": {}, "fits": true, "n_paras": 134, "para": {}, "pmcid": "PMC12783251", "relevant": true, "year": "2026"}
+{"chars": 38010, "doc": {"exponential": 1, "power": 6}, "fits": true, "n_paras": 56, "para": {"power": 1}, "pmcid": "PMC12815819", "relevant": true, "year": "2025"}
+{"chars": 53783, "doc": {"linear": 1, "negative_exponential": 2}, "fits": false, "n_paras": 66, "para": {}, "pmcid": "PMC12852187", "relevant": true, "year": "2026"}
+{"chars": 51203, "doc": {}, "fits": false, "n_paras": 78, "para": {}, "pmcid": "PMC12854812", "relevant": true, "year": "2026"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC12856782", "year": "2026"}
+{"chars": 46506, "doc": {"exponential": 2, "linear": 5, "power": 4, "small_island_effect": 1}, "fits": true, "n_paras": 63, "para": {"exponential": 1, "power": 1, "small_island_effect": 1}, "pmcid": "PMC12865510", "relevant": true, "year": "2026"}
+{"chars": 38504, "doc": {}, "fits": true, "n_paras": 58, "para": {}, "pmcid": "PMC12880551", "relevant": true, "year": "2026"}
+{"chars": 90010, "doc": {}, "fits": false, "n_paras": 93, "para": {}, "pmcid": "PMC12881757", "relevant": true, "year": "2026"}
+{"chars": 62125, "doc": {"linear": 24}, "fits": true, "n_paras": 124, "para": {}, "pmcid": "PMC12896779", "relevant": true, "year": "2026"}
+{"chars": 30358, "doc": {}, "fits": false, "n_paras": 45, "para": {}, "pmcid": "PMC12918176", "relevant": true, "year": "2026"}
+{"chars": 29785, "doc": {"linear": 1, "persistence": 1, "small_island_effect": 4}, "fits": true, "n_paras": 55, "para": {"linear": 1, "persistence": 1}, "pmcid": "PMC12919241", "relevant": true, "year": "2026"}
+{"chars": 55418, "doc": {"linear": 12, "logarithmic": 1, "piecewise_breakpoint": 27, "power": 59}, "fits": true, "n_paras": 66, "para": {"piecewise_breakpoint": 4, "power": 7}, "pmcid": "PMC12933073", "relevant": true, "year": "2026"}
+{"chars": 92720, "doc": {"linear": 1}, "fits": false, "n_paras": 209, "para": {}, "pmcid": "PMC12944466", "relevant": true, "year": "2026"}
+{"chars": 32146, "doc": {"linear": 3}, "fits": false, "n_paras": 46, "para": {"linear": 1}, "pmcid": "PMC13005998", "relevant": true, "year": "2026"}
+{"chars": 54087, "doc": {"asymptotic_regression": 1, "extended_power": 2, "kobayashi": 2, "linear": 3, "monod": 1, "power": 4}, "fits": true, "n_paras": 69, "para": {"extended_power": 2, "kobayashi": 2, "linear": 1, "power": 3}, "pmcid": "PMC13036301", "relevant": true, "year": "2026"}
+{"chars": 80031, "doc": {"linear": 2, "negative_exponential": 1}, "fits": true, "n_paras": 104, "para": {}, "pmcid": "PMC13039725", "relevant": true, "year": "2026"}
+{"chars": 53249, "doc": {"linear": 2}, "fits": true, "n_paras": 57, "para": {}, "pmcid": "PMC13044500", "relevant": true, "year": "2026"}
+{"pmcid": "PMC13053170", "relevant": false, "year": "2026"}
+{"chars": 38857, "doc": {"linear": 2, "power": 2}, "fits": true, "n_paras": 55, "para": {"power": 2}, "pmcid": "PMC13056101", "relevant": true, "year": "2026"}
+{"pmcid": "PMC13066765", "relevant": false, "year": "2026"}
+{"chars": 46356, "doc": {"linear": 2}, "fits": true, "n_paras": 50, "para": {}, "pmcid": "PMC13068046", "relevant": true, "year": "2026"}
+{"chars": 65819, "doc": {"linear": 4, "power": 4}, "fits": true, "n_paras": 82, "para": {"power": 2}, "pmcid": "PMC13068500", "relevant": true, "year": "2026"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC13083396", "year": "2024"}
+{"pmcid": "PMC13093797", "relevant": false, "year": "2026"}
+{"pmcid": "PMC13127230", "relevant": false, "year": "2026"}
+{"chars": 47507, "doc": {}, "fits": false, "n_paras": 49, "para": {}, "pmcid": "PMC13127564", "relevant": true, "year": "2026"}
+{"chars": 74464, "doc": {"logarithmic": 6}, "fits": true, "n_paras": 78, "para": {}, "pmcid": "PMC13128321", "relevant": true, "year": "2026"}
+{"chars": 49744, "doc": {"linear": 1, "power": 3}, "fits": true, "n_paras": 45, "para": {}, "pmcid": "PMC13156477", "relevant": true, "year": "2026"}
+{"chars": 57144, "doc": {"monod": 2, "power": 1}, "fits": true, "n_paras": 88, "para": {"power": 1}, "pmcid": "PMC13171632", "relevant": true, "year": "2026"}
+{"chars": 54087, "doc": {}, "fits": false, "n_paras": 56, "para": {}, "pmcid": "PMC13181165", "relevant": true, "year": "2026"}
+{"chars": 49260, "doc": {"power": 28}, "fits": true, "n_paras": 50, "para": {"power": 4}, "pmcid": "PMC13184973", "relevant": true, "year": "2026"}
+{"chars": 6440, "doc": {}, "fits": false, "n_paras": 16, "para": {}, "pmcid": "PMC13187764", "relevant": true, "year": "2026"}
+{"chars": 42357, "doc": {"linear": 1}, "fits": true, "n_paras": 70, "para": {}, "pmcid": "PMC13200658", "relevant": true, "year": "2026"}
+{"chars": 106097, "doc": {}, "fits": true, "n_paras": 102, "para": {}, "pmcid": "PMC13207803", "relevant": true, "year": "2026"}
+{"chars": 47904, "doc": {"linear": 8}, "fits": true, "n_paras": 71, "para": {}, "pmcid": "PMC13244079", "relevant": true, "year": "2026"}
+{"chars": 22887, "doc": {}, "fits": false, "n_paras": 40, "para": {}, "pmcid": "PMC13250293", "relevant": true, "year": "2026"}
+{"chars": 53589, "doc": {"linear": 9, "piecewise_breakpoint": 1}, "fits": false, "n_paras": 44, "para": {"linear": 1}, "pmcid": "PMC13250301", "relevant": true, "year": "2026"}
+{"pmcid": "PMC13264284", "relevant": false, "year": "2026"}
+{"chars": 45761, "doc": {"linear": 1}, "fits": false, "n_paras": 66, "para": {}, "pmcid": "PMC13267914", "relevant": true, "year": "2026"}
+{"chars": 57106, "doc": {}, "fits": false, "n_paras": 49, "para": {}, "pmcid": "PMC13296505", "relevant": true, "year": "2026"}
+{"chars": 58652, "doc": {"exponential": 2, "linear": 2, "power": 5}, "fits": true, "n_paras": 59, "para": {"exponential": 1, "power": 1}, "pmcid": "PMC13314317", "relevant": true, "year": "2026"}
+{"chars": 67350, "doc": {}, "fits": false, "n_paras": 91, "para": {}, "pmcid": "PMC13319304", "relevant": true, "year": "2026"}
+{"chars": 51542, "doc": {"linear": 1, "power": 2}, "fits": false, "n_paras": 128, "para": {"power": 1}, "pmcid": "PMC13338719", "relevant": true, "year": "2026"}
+{"chars": 41448, "doc": {"linear": 1, "logarithmic": 1, "piecewise_breakpoint": 24, "power": 2}, "fits": true, "n_paras": 60, "para": {"piecewise_breakpoint": 5}, "pmcid": "PMC13345990", "relevant": true, "year": "2026"}
+{"chars": 36843, "doc": {}, "fits": true, "n_paras": 54, "para": {}, "pmcid": "PMC13348166", "relevant": true, "year": "2026"}
+{"chars": 32866, "doc": {"linear": 1}, "fits": true, "n_paras": 57, "para": {}, "pmcid": "PMC13357251", "relevant": true, "year": "2026"}
+{"chars": 55443, "doc": {"linear": 1, "power": 3}, "fits": false, "n_paras": 85, "para": {"power": 2}, "pmcid": "PMC13359650", "relevant": true, "year": "2026"}
+{"chars": 54470, "doc": {"linear": 1}, "fits": true, "n_paras": 48, "para": {}, "pmcid": "PMC13363897", "relevant": true, "year": "2026"}
+{"chars": 140123, "doc": {"linear": 3}, "fits": true, "n_paras": 427, "para": {}, "pmcid": "PMC13379091", "relevant": true, "year": "2026"}
+{"chars": 51889, "doc": {"linear": 2}, "fits": true, "n_paras": 68, "para": {}, "pmcid": "PMC13387144", "relevant": true, "year": "2026"}
+{"chars": 57210, "doc": {"linear": 1, "power": 4}, "fits": true, "n_paras": 49, "para": {"linear": 1, "power": 1}, "pmcid": "PMC13394461", "relevant": true, "year": "2026"}
+{"chars": 58777, "doc": {"linear": 5}, "fits": true, "n_paras": 78, "para": {"linear": 1}, "pmcid": "PMC13414245", "relevant": true, "year": "2026"}
+{"pmcid": "PMC13476761", "relevant": false, "year": "2026"}
+{"chars": 57170, "doc": {"linear": 1}, "fits": true, "n_paras": 52, "para": {}, "pmcid": "PMC13499811", "relevant": true, "year": "2026"}
+{"chars": 36603, "doc": {"exponential": 1, "power": 10}, "fits": true, "n_paras": 68, "para": {"power": 1}, "pmcid": "PMC13530204", "relevant": true, "year": "2026"}
+{"chars": 56422, "doc": {"linear": 2, "piecewise_breakpoint": 2}, "fits": true, "n_paras": 69, "para": {}, "pmcid": "PMC13545490", "relevant": true, "year": "2026"}
+{"chars": 31298, "doc": {"linear": 1}, "fits": true, "n_paras": 40, "para": {}, "pmcid": "PMC13552722", "relevant": true, "year": "2026"}
+{"chars": 52341, "doc": {"linear": 4, "power": 2}, "fits": true, "n_paras": 84, "para": {"linear": 1, "power": 2}, "pmcid": "PMC13578352", "relevant": true, "year": "2026"}
+{"chars": 36843, "doc": {}, "fits": true, "n_paras": 48, "para": {}, "pmcid": "PMC13615778", "relevant": true, "year": "2026"}
+{"chars": 65161, "doc": {"power": 1}, "fits": false, "n_paras": 108, "para": {}, "pmcid": "PMC13620222", "relevant": true, "year": "2026"}
+{"chars": 32182, "doc": {"monod": 1, "power": 7}, "fits": false, "n_paras": 73, "para": {}, "pmcid": "PMC13641944", "relevant": true, "year": "2026"}
+{"chars": 78224, "doc": {"linear": 5}, "fits": true, "n_paras": 98, "para": {}, "pmcid": "PMC13658041", "relevant": true, "year": "2026"}
+{"chars": 43716, "doc": {"linear": 1, "power": 1}, "fits": true, "n_paras": 72, "para": {"linear": 1, "power": 1}, "pmcid": "PMC13674083", "relevant": true, "year": "2026"}
+{"chars": 24790, "doc": {"linear": 2}, "fits": true, "n_paras": 37, "para": {}, "pmcid": "PMC13678628", "relevant": true, "year": "2026"}
+{"chars": 73229, "doc": {"power": 1, "small_island_effect": 1}, "fits": true, "n_paras": 54, "para": {"power": 1, "small_island_effect": 1}, "pmcid": "PMC13722715", "relevant": true, "year": "2026"}
+{"chars": 40930, "doc": {}, "fits": false, "n_paras": 51, "para": {}, "pmcid": "PMC13725536", "relevant": true, "year": "2026"}
+{"chars": 89822, "doc": {"linear": 1, "logistic": 1, "power": 8}, "fits": true, "n_paras": 133, "para": {}, "pmcid": "PMC13730642", "relevant": true, "year": "2026"}
+{"chars": 64788, "doc": {"linear": 1}, "fits": false, "n_paras": 74, "para": {}, "pmcid": "PMC13750331", "relevant": true, "year": "2026"}
+{"chars": 70072, "doc": {"linear": 1}, "fits": true, "n_paras": 572, "para": {"linear": 1}, "pmcid": "PMC13762359", "relevant": true, "year": "2026"}
+{"chars": 64305, "doc": {"power": 1}, "fits": true, "n_paras": 74, "para": {"power": 1}, "pmcid": "PMC13769623", "relevant": true, "year": "2026"}
+{"chars": 49954, "doc": {"linear": 1}, "fits": false, "n_paras": 250, "para": {}, "pmcid": "PMC13781365", "relevant": true, "year": "2026"}
+{"pmcid": "PMC13781517", "relevant": false, "year": "2026"}
+{"chars": 17512, "doc": {"monod": 2}, "fits": false, "n_paras": 50, "para": {}, "pmcid": "PMC13785935", "relevant": true, "year": "2026"}
+{"chars": 74564, "doc": {}, "fits": false, "n_paras": 99, "para": {}, "pmcid": "PMC13787125", "relevant": true, "year": "2026"}
+{"chars": 32416, "doc": {"linear": 1}, "fits": false, "n_paras": 40, "para": {}, "pmcid": "PMC13789402", "relevant": true, "year": "2026"}
+{"chars": 18600, "doc": {}, "fits": false, "n_paras": 30, "para": {}, "pmcid": "PMC13792225", "relevant": true, "year": "2024"}
+{"chars": 52007, "doc": {"linear": 3, "negative_exponential": 2}, "fits": true, "n_paras": 55, "para": {}, "pmcid": "PMC13809337", "relevant": true, "year": "2026"}
+{"chars": 23798, "doc": {"linear": 3, "power": 1}, "fits": true, "n_paras": 22, "para": {}, "pmcid": "PMC4728489", "relevant": true, "year": "2016"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC4759521", "year": "2016"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC4777546", "year": "2016"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC4804487", "year": "2016"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC4810815", "year": "2016"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC4858760", "year": "2016"}
+{"chars": 45489, "doc": {"linear": 20, "power": 1}, "fits": true, "n_paras": 63, "para": {"linear": 1, "power": 1}, "pmcid": "PMC4866765", "relevant": true, "year": "2016"}
+{"chars": 36856, "doc": {}, "fits": false, "n_paras": 70, "para": {}, "pmcid": "PMC4973955", "relevant": true, "year": "2016"}
+{"chars": 45868, "doc": {"power": 2}, "fits": true, "n_paras": 61, "para": {"power": 1}, "pmcid": "PMC4979711", "relevant": true, "year": "2016"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC4999050", "year": "2016"}
+{"chars": 17318, "doc": {"linear": 2, "logarithmic": 2, "power": 3}, "fits": true, "n_paras": 28, "para": {"linear": 2, "logarithmic": 1, "power": 2}, "pmcid": "PMC5003819", "relevant": true, "year": "2016"}
+{"chars": 71236, "doc": {"linear": 1, "logarithmic": 2, "power": 5}, "fits": true, "n_paras": 94, "para": {"logarithmic": 1, "power": 2}, "pmcid": "PMC5023648", "relevant": true, "year": "2016"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC5024350", "year": "2016"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC5042061", "year": "2016"}
+{"chars": 55749, "doc": {"power": 33}, "fits": true, "n_paras": 42, "para": {"power": 10}, "pmcid": "PMC5054576", "relevant": true, "year": "2016"}
+{"chars": 38269, "doc": {"exponential": 1, "linear": 1, "logarithmic": 1, "power": 11}, "fits": true, "n_paras": 39, "para": {}, "pmcid": "PMC5067660", "relevant": true, "year": "2016"}
+{"error": "[WinError 10054] Foi for\u00e7ado o cancelamento de uma conex\u00e3o existente pelo host remoto", "pmcid": "PMC5113869", "year": "2016"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC5167013", "year": "2016"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC5244475", "year": "2017"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC5263137", "year": "2017"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC5321745", "year": "2017"}
+{"chars": 30932, "doc": {"linear": 1}, "fits": true, "n_paras": 66, "para": {}, "pmcid": "PMC5353668", "relevant": true, "year": "2017"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC5371421", "year": "2017"}
+{"chars": 37206, "doc": {"linear": 2, "logistic": 1}, "fits": true, "n_paras": 44, "para": {}, "pmcid": "PMC5413941", "relevant": true, "year": "2017"}
+{"chars": 35658, "doc": {"exponential": 5, "linear": 1, "power": 19}, "fits": true, "n_paras": 55, "para": {"power": 1}, "pmcid": "PMC5454453", "relevant": true, "year": "2017"}
+{"chars": 45902, "doc": {"exponential": 1, "linear": 2, "logistic": 2}, "fits": false, "n_paras": 56, "para": {}, "pmcid": "PMC5458146", "relevant": true, "year": "2017"}
+{"chars": 54094, "doc": {"linear": 3, "logistic": 1}, "fits": true, "n_paras": 96, "para": {"linear": 1}, "pmcid": "PMC5466001", "relevant": true, "year": "2017"}
+{"chars": 40837, "doc": {"linear": 5, "power": 10, "small_island_effect": 3}, "fits": true, "n_paras": 70, "para": {"power": 4}, "pmcid": "PMC5511228", "relevant": true, "year": "2017"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC5515451", "year": "2017"}
+{"chars": 33209, "doc": {"linear": 4}, "fits": true, "n_paras": 65, "para": {"linear": 1}, "pmcid": "PMC5540478", "relevant": true, "year": "2017"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC5587450", "year": "2017"}
+{"chars": 35270, "doc": {"linear": 12, "power": 2}, "fits": false, "n_paras": 41, "para": {"linear": 7, "power": 2}, "pmcid": "PMC5635007", "relevant": true, "year": "2017"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC5655738", "year": "2017"}
+{"chars": 51107, "doc": {}, "fits": false, "n_paras": 77, "para": {}, "pmcid": "PMC5667537", "relevant": true, "year": "2017"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC5682291", "year": "2017"}
+{"chars": 31555, "doc": {"logarithmic": 2, "piecewise_breakpoint": 6, "power": 3, "small_island_effect": 4}, "fits": true, "n_paras": 53, "para": {"logarithmic": 1, "power": 2, "small_island_effect": 2}, "pmcid": "PMC5723584", "relevant": true, "year": "2017"}
+{"chars": 45127, "doc": {"linear": 2, "logarithmic": 1, "power": 2}, "fits": true, "n_paras": 74, "para": {"linear": 1, "logarithmic": 1, "power": 1}, "pmcid": "PMC5736758", "relevant": true, "year": "2017"}
+{"chars": 36194, "doc": {"linear": 4}, "fits": true, "n_paras": 57, "para": {}, "pmcid": "PMC5738139", "relevant": true, "year": "2017"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC5743485", "year": "2017"}
+{"chars": 41422, "doc": {"exponential": 7, "linear": 2, "logistic": 8, "power": 8}, "fits": true, "n_paras": 85, "para": {"exponential": 1, "logistic": 5, "power": 4}, "pmcid": "PMC5815336", "relevant": true, "year": "2018"}
+{"chars": 53099, "doc": {"linear": 3, "power": 2, "weibull": 1}, "fits": true, "n_paras": 68, "para": {"power": 1}, "pmcid": "PMC5874926", "relevant": true, "year": "2018"}
+{"chars": 67948, "doc": {"exponential": 1, "logarithmic": 1, "power": 3}, "fits": true, "n_paras": 66, "para": {"exponential": 1, "logarithmic": 1, "power": 1}, "pmcid": "PMC5915414", "relevant": true, "year": "2018"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC6007631", "year": "2018"}
+{"chars": 48032, "doc": {"power": 1, "small_island_effect": 1}, "fits": true, "n_paras": 53, "para": {"power": 1, "small_island_effect": 1}, "pmcid": "PMC6065337", "relevant": true, "year": "2018"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC6065338", "year": "2018"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC6090070", "year": "2018"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC6091936", "year": "2018"}
+{"chars": 45124, "doc": {"exponential": 3, "linear": 3, "logarithmic": 1, "lomolino": 5, "monod": 8, "negative_exponential": 5, "piecewise_breakpoint": 2, "power": 6, "rational": 3, "small_island_effect": 1, "weibull": 28}, "fits": true, "n_paras": 48, "para": {"exponential": 1, "linear": 1, "logarithmic": 1, "monod": 1, "negative_exponential": 1, "piecewise_breakpoint": 1, "power": 3, "small_island_effect": 1, "weibull": 2}, "pmcid": "PMC6093157", "relevant": true, "year": "2016"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC6106163", "year": "2018"}
+{"chars": 23176, "doc": {}, "fits": false, "n_paras": 31, "para": {}, "pmcid": "PMC6164763", "relevant": true, "year": "2018"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC6170487", "year": "2018"}
+{"chars": 27745, "doc": {"linear": 1, "piecewise_breakpoint": 2}, "fits": true, "n_paras": 46, "para": {}, "pmcid": "PMC6170539", "relevant": true, "year": "2018"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC6206192", "year": "2018"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC6258687", "year": "2018"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC6261552", "year": "2018"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC6276595", "year": "2018"}
+{"chars": 52027, "doc": {"linear": 5}, "fits": true, "n_paras": 58, "para": {"linear": 4}, "pmcid": "PMC6303743", "relevant": true, "year": "2018"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC6303760", "year": "2018"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC6308881", "year": "2018"}
+{"chars": 55737, "doc": {"linear": 1, "power": 2}, "fits": false, "n_paras": 68, "para": {"power": 2}, "pmcid": "PMC6336250", "relevant": true, "year": "2019"}
+{"error": "[WinError 10054] Foi for\u00e7ado o cancelamento de uma conex\u00e3o existente pelo host remoto", "pmcid": "PMC6370682", "year": "2019"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC6371047", "year": "2018"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC6392351", "year": "2019"}
+{"chars": 37463, "doc": {"linear": 1, "power": 12}, "fits": true, "n_paras": 65, "para": {"power": 4}, "pmcid": "PMC6395440", "relevant": true, "year": "2019"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC6431056", "year": "2019"}
+{"chars": 45022, "doc": {"linear": 1}, "fits": false, "n_paras": 50, "para": {}, "pmcid": "PMC6443044", "relevant": true, "year": "2019"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC6461623", "year": "2019"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC6462183", "year": "2019"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC6466120", "year": "2019"}
+{"chars": 34935, "doc": {"linear": 1}, "fits": false, "n_paras": 47, "para": {}, "pmcid": "PMC6468056", "relevant": true, "year": "2019"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC6518933", "year": "2019"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC6525496", "year": "2019"}
+{"chars": 51462, "doc": {}, "fits": true, "n_paras": 63, "para": {}, "pmcid": "PMC6544304", "relevant": true, "year": "2019"}
+{"chars": 44336, "doc": {"linear": 1, "power": 2}, "fits": true, "n_paras": 63, "para": {"power": 2}, "pmcid": "PMC6546085", "relevant": true, "year": "2019"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC6560093", "year": "2019"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC6619805", "year": "2019"}
+{"chars": 56939, "doc": {"linear": 6, "power": 4}, "fits": true, "n_paras": 78, "para": {"linear": 2, "power": 3}, "pmcid": "PMC6625499", "relevant": true, "year": "2019"}
+{"chars": 22064, "doc": {"linear": 1, "power": 1}, "fits": true, "n_paras": 24, "para": {"linear": 1}, "pmcid": "PMC6635915", "relevant": true, "year": "2019"}
+{"chars": 37848, "doc": {"linear": 9, "piecewise_breakpoint": 58, "power": 3, "small_island_effect": 3}, "fits": true, "n_paras": 49, "para": {"linear": 1, "piecewise_breakpoint": 8, "small_island_effect": 1}, "pmcid": "PMC6662316", "relevant": true, "year": "2019"}
+{"pmcid": "PMC6686982", "relevant": false, "year": "2019"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC6717286", "year": "2019"}
+{"chars": 55051, "doc": {"linear": 4, "power": 1}, "fits": true, "n_paras": 86, "para": {"power": 1}, "pmcid": "PMC6745872", "relevant": true, "year": "2019"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC6754601", "year": "2019"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC6822934", "year": "2019"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC6849768", "year": "2018"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC6851599", "year": "2019"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC6863846", "year": "2019"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC6864175", "year": "2019"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC6904574", "year": "2019"}
+{"chars": 52267, "doc": {"exponential": 1, "linear": 11, "logarithmic": 5, "logistic": 1, "monod": 6, "negative_exponential": 2, "power": 15, "rational": 1, "weibull": 6}, "fits": true, "n_paras": 69, "para": {"exponential": 1, "linear": 4, "logarithmic": 1, "logistic": 1, "monod": 1, "negative_exponential": 1, "power": 3, "weibull": 1}, "pmcid": "PMC6938349", "relevant": true, "year": "2019"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC6966870", "year": "2020"}
+{"chars": 11094, "doc": {}, "fits": false, "n_paras": 13, "para": {}, "pmcid": "PMC7013044", "relevant": true, "year": "2020"}
+{"chars": 44606, "doc": {}, "fits": true, "n_paras": 83, "para": {}, "pmcid": "PMC7027465", "relevant": true, "year": "2020"}
+{"pmcid": "PMC7029090", "relevant": false, "year": "2020"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC7029950", "year": "2020"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC7031163", "year": "2020"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC7034864", "year": "2020"}
+{"chars": 56045, "doc": {"linear": 1, "monod": 2}, "fits": true, "n_paras": 107, "para": {}, "pmcid": "PMC7065764", "relevant": true, "year": "2020"}
+{"chars": 37594, "doc": {"linear": 8}, "fits": true, "n_paras": 60, "para": {"linear": 1}, "pmcid": "PMC7069287", "relevant": true, "year": "2020"}
+{"chars": 48660, "doc": {"power": 2}, "fits": false, "n_paras": 74, "para": {"power": 1}, "pmcid": "PMC7112212", "relevant": true, "year": "2020"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC7186488", "year": "2020"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC7242763", "year": "2020"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC7305120", "year": "2020"}
+{"chars": 35764, "doc": {"linear": 3, "piecewise_breakpoint": 2}, "fits": true, "n_paras": 42, "para": {}, "pmcid": "PMC7305213", "relevant": true, "year": "2020"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC7334633", "year": "2021"}
+{"chars": 75186, "doc": {"piecewise_breakpoint": 1}, "fits": true, "n_paras": 116, "para": {}, "pmcid": "PMC7342003", "relevant": true, "year": "2020"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC7379931", "year": "2019"}
+{"chars": 32490, "doc": {"linear": 4}, "fits": false, "n_paras": 46, "para": {}, "pmcid": "PMC7391309", "relevant": true, "year": "2020"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC7411895", "year": "2020"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC7449453", "year": "2020"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC7497049", "year": "2020"}
+{"chars": 25436, "doc": {"small_island_effect": 5}, "fits": false, "n_paras": 105, "para": {"small_island_effect": 1}, "pmcid": "PMC7498472", "relevant": true, "year": "2020"}
+{"chars": 30361, "doc": {"linear": 1, "logarithmic": 1, "power": 1}, "fits": true, "n_paras": 49, "para": {"logarithmic": 1, "power": 1}, "pmcid": "PMC7505835", "relevant": true, "year": "2020"}
+{"chars": 77350, "doc": {"logistic": 3}, "fits": true, "n_paras": 84, "para": {}, "pmcid": "PMC7506021", "relevant": true, "year": "2020"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC7512802", "year": "2018"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC7514223", "year": "2019"}
+{"chars": 51439, "doc": {"linear": 3, "power": 2}, "fits": false, "n_paras": 137, "para": {}, "pmcid": "PMC7515227", "relevant": true, "year": "2019"}
+{"chars": 33826, "doc": {"linear": 3}, "fits": true, "n_paras": 58, "para": {}, "pmcid": "PMC7518183", "relevant": true, "year": "2020"}
+{"chars": 33406, "doc": {"linear": 3}, "fits": false, "n_paras": 61, "para": {}, "pmcid": "PMC7553913", "relevant": true, "year": "2020"}
+{"chars": 36708, "doc": {"power": 12}, "fits": true, "n_paras": 48, "para": {"power": 5}, "pmcid": "PMC7563763", "relevant": true, "year": "2020"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC7566276", "year": "2020"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC7593146", "year": "2020"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC7593163", "year": "2020"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC7604420", "year": "2020"}
+{"chars": 51216, "doc": {"linear": 9, "power": 10}, "fits": true, "n_paras": 50, "para": {"linear": 1, "power": 2}, "pmcid": "PMC7614028", "relevant": true, "year": "2021"}
+{"chars": 39351, "doc": {"linear": 11, "power": 7}, "fits": true, "n_paras": 56, "para": {"linear": 1, "power": 3}, "pmcid": "PMC7694949", "relevant": true, "year": "2020"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC7771130", "year": "2020"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC7863391", "year": "2021"}
+{"chars": 33792, "doc": {}, "fits": false, "n_paras": 158, "para": {}, "pmcid": "PMC7900234", "relevant": true, "year": "2021"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC7900956", "year": "2021"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC7907356", "year": "2021"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC7932178", "year": "2021"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC7934898", "year": "2021"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC7942985", "year": "2021"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC7959581", "year": "2020"}
+{"chars": 49934, "doc": {}, "fits": false, "n_paras": 80, "para": {}, "pmcid": "PMC7981229", "relevant": true, "year": "2021"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC8093681", "year": "2021"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC8095712", "year": "2021"}
+{"chars": 27564, "doc": {"exponential": 1, "power": 11}, "fits": true, "n_paras": 54, "para": {"exponential": 1, "power": 4}, "pmcid": "PMC8102914", "relevant": true, "year": "2021"}
+{"chars": 55714, "doc": {"power": 2}, "fits": true, "n_paras": 104, "para": {}, "pmcid": "PMC8131802", "relevant": true, "year": "2021"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC8142928", "year": "2021"}
+{"pmcid": "PMC8187274", "relevant": false, "year": "2021"}
+{"chars": 38584, "doc": {"linear": 1}, "fits": true, "n_paras": 68, "para": {}, "pmcid": "PMC8207161", "relevant": true, "year": "2021"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC8216932", "year": "2021"}
+{"chars": 42060, "doc": {}, "fits": false, "n_paras": 58, "para": {}, "pmcid": "PMC8216943", "relevant": true, "year": "2021"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC8237826", "year": "2021"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC8251983", "year": "2021"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC8258231", "year": "2021"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC8259361", "year": "2021"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC8355185", "year": "2021"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC8366879", "year": "2021"}
+{"chars": 32366, "doc": {"power": 10}, "fits": false, "n_paras": 30, "para": {"power": 3}, "pmcid": "PMC8443627", "relevant": true, "year": "2021"}
+{"chars": 35036, "doc": {"linear": 1, "power": 4}, "fits": true, "n_paras": 65, "para": {"power": 1}, "pmcid": "PMC8497975", "relevant": true, "year": "2021"}
+{"chars": 32274, "doc": {"linear": 2}, "fits": true, "n_paras": 38, "para": {"linear": 1}, "pmcid": "PMC8511749", "relevant": true, "year": "2021"}
+{"chars": 41350, "doc": {"linear": 1, "power": 8}, "fits": true, "n_paras": 69, "para": {"power": 1}, "pmcid": "PMC8518128", "relevant": true, "year": "2021"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC8525089", "year": "2021"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC8539301", "year": "2021"}
+{"chars": 51190, "doc": {"logarithmic": 1, "power": 1}, "fits": true, "n_paras": 41, "para": {"logarithmic": 1, "power": 1}, "pmcid": "PMC8548393", "relevant": true, "year": "2021"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC8618681", "year": "2021"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC8670959", "year": "2021"}
+{"chars": 39225, "doc": {"power": 6}, "fits": true, "n_paras": 60, "para": {"power": 1}, "pmcid": "PMC8692740", "relevant": true, "year": "2021"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC8717120", "year": "2021"}
+{"chars": 8760, "doc": {}, "fits": false, "n_paras": 23, "para": {}, "pmcid": "PMC8794751", "relevant": true, "year": "2022"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC8807604", "year": "2022"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC8809435", "year": "2022"}
+{"chars": 49492, "doc": {"linear": 1, "power": 1}, "fits": false, "n_paras": 72, "para": {}, "pmcid": "PMC9062518", "relevant": true, "year": "2022"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC9073030", "year": "2022"}
+{"chars": 32993, "doc": {"exponential": 1, "power": 2}, "fits": true, "n_paras": 63, "para": {"power": 1}, "pmcid": "PMC9109170", "relevant": true, "year": "2022"}
+{"chars": 41602, "doc": {"linear": 2, "logarithmic": 1, "power": 3}, "fits": true, "n_paras": 113, "para": {"linear": 1, "logarithmic": 1, "power": 2}, "pmcid": "PMC9110355", "relevant": true, "year": "2022"}
+{"chars": 64699, "doc": {}, "fits": false, "n_paras": 92, "para": {}, "pmcid": "PMC9126947", "relevant": true, "year": "2022"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC9130305", "year": "2022"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC9168492", "year": "2022"}
+{"chars": 35816, "doc": {}, "fits": false, "n_paras": 46, "para": {}, "pmcid": "PMC9169649", "relevant": true, "year": "2022"}
+{"chars": 10176, "doc": {}, "fits": false, "n_paras": 18, "para": {}, "pmcid": "PMC9170067", "relevant": true, "year": "2022"}
+{"chars": 45261, "doc": {"linear": 2, "power": 1}, "fits": true, "n_paras": 49, "para": {}, "pmcid": "PMC9189332", "relevant": true, "year": "2022"}
+{"chars": 41300, "doc": {}, "fits": true, "n_paras": 46, "para": {}, "pmcid": "PMC9228074", "relevant": true, "year": "2022"}
+{"chars": 45658, "doc": {"linear": 6}, "fits": false, "n_paras": 66, "para": {}, "pmcid": "PMC9251884", "relevant": true, "year": "2022"}
+{"chars": 44638, "doc": {}, "fits": true, "n_paras": 48, "para": {}, "pmcid": "PMC9271200", "relevant": true, "year": "2022"}
+{"pmcid": "PMC9285089", "relevant": false, "year": "2021"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC9299942", "year": "2022"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC9306755", "year": "2022"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC9309027", "year": "2022"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC9355350", "year": "2022"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC9367816", "year": "2022"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC9382643", "year": "2022"}
+{"chars": 43071, "doc": {}, "fits": false, "n_paras": 74, "para": {}, "pmcid": "PMC9388134", "relevant": true, "year": "2022"}
+{"chars": 43441, "doc": {"linear": 1}, "fits": false, "n_paras": 44, "para": {"linear": 1}, "pmcid": "PMC9408002", "relevant": true, "year": "2022"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC9411111", "year": "2022"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC9432693", "year": "2022"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC9461347", "year": "2022"}
+{"chars": 45650, "doc": {}, "fits": true, "n_paras": 63, "para": {}, "pmcid": "PMC9486822", "relevant": true, "year": "2022"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC9534451", "year": "2022"}
+{"chars": 41379, "doc": {"linear": 4, "power": 1}, "fits": true, "n_paras": 45, "para": {"linear": 1, "power": 1}, "pmcid": "PMC9540106", "relevant": true, "year": "2022"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC9540251", "year": "2022"}
+{"chars": 40443, "doc": {"kobayashi": 2, "power": 4}, "fits": false, "n_paras": 61, "para": {"kobayashi": 1, "power": 4}, "pmcid": "PMC9547801", "relevant": true, "year": "2022"}
+{"chars": 23636, "doc": {"power": 3}, "fits": true, "n_paras": 54, "para": {}, "pmcid": "PMC9549050", "relevant": true, "year": "2022"}
+{"chars": 41341, "doc": {"linear": 1}, "fits": true, "n_paras": 57, "para": {}, "pmcid": "PMC9559554", "relevant": true, "year": "2023"}
+{"chars": 14827, "doc": {}, "fits": false, "n_paras": 18, "para": {}, "pmcid": "PMC9597673", "relevant": true, "year": "2022"}
+{"chars": 28121, "doc": {"linear": 5, "power": 1}, "fits": true, "n_paras": 51, "para": {"linear": 1, "power": 1}, "pmcid": "PMC9611600", "relevant": true, "year": "2022"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC9649668", "year": "2022"}
+{"chars": 32378, "doc": {"linear": 1}, "fits": true, "n_paras": 58, "para": {}, "pmcid": "PMC9654704", "relevant": true, "year": "2022"}
+{"chars": 65792, "doc": {"linear": 4, "power": 4}, "fits": true, "n_paras": 69, "para": {"linear": 1, "power": 1}, "pmcid": "PMC9679027", "relevant": true, "year": "2022"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC9709042", "year": "2022"}
+{"chars": 47939, "doc": {"linear": 3, "power": 2}, "fits": true, "n_paras": 66, "para": {"linear": 1, "power": 1}, "pmcid": "PMC9723781", "relevant": true, "year": "2021"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC9747783", "year": "2022"}
+{"chars": 30386, "doc": {"linear": 1, "small_island_effect": 4}, "fits": true, "n_paras": 49, "para": {"linear": 1, "small_island_effect": 2}, "pmcid": "PMC9755811", "relevant": true, "year": "2022"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC9757742", "year": "2022"}
+{"chars": 65009, "doc": {}, "fits": true, "n_paras": 122, "para": {}, "pmcid": "PMC9772399", "relevant": true, "year": "2022"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC9780280", "year": "2022"}
+{"chars": 65556, "doc": {"linear": 20, "logarithmic": 1}, "fits": false, "n_paras": 200, "para": {"logarithmic": 1}, "pmcid": "PMC9787994", "relevant": true, "year": "2022"}
+{"chars": 64803, "doc": {"exponential": 1}, "fits": false, "n_paras": 55, "para": {}, "pmcid": "PMC9796449", "relevant": true, "year": "2022"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC9804605", "year": "2022"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC9848483", "year": "2022"}
+{"chars": 39694, "doc": {"monod": 1}, "fits": false, "n_paras": 57, "para": {}, "pmcid": "PMC9855886", "relevant": true, "year": "2023"}
+{"chars": 35319, "doc": {"linear": 2, "power": 4}, "fits": true, "n_paras": 58, "para": {"linear": 2, "power": 4}, "pmcid": "PMC9909023", "relevant": true, "year": "2023"}
+{"chars": 50233, "doc": {}, "fits": true, "n_paras": 106, "para": {}, "pmcid": "PMC9910049", "relevant": true, "year": "2023"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC9910082", "year": "2023"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC9926176", "year": "2023"}
+{"chars": 56194, "doc": {"linear": 4, "power": 1}, "fits": true, "n_paras": 170, "para": {}, "pmcid": "PMC9946215", "relevant": true, "year": "2023"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC9951200", "year": "2023"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC9962199", "year": "2023"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC9964997", "year": "2023"}
+{"chars": 26195, "doc": {"linear": 3, "logarithmic": 2}, "fits": true, "n_paras": 47, "para": {"linear": 1, "logarithmic": 1}, "pmcid": "PMC9988864", "relevant": true, "year": "2023"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC9994611", "year": "2023"}
+{"error": "<urlopen error [Errno 11001] getaddrinfo failed>", "pmcid": "PMC9994616", "year": "2023"}
