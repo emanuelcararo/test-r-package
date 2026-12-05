@@ -1,0 +1,74 @@
+{
+  "package": "sarforms",
+  "version": "0.1.0",
+  "measured_on": "2026-12-04",
+  "environment": {
+    "r_version": "4.3.1",
+    "platform": "x86_64-w64-mingw32 (Windows 11)",
+    "runtime_dependencies": ["stats", "graphics", "utils"]
+  },
+  "budget": {
+    "spec_runtime_budget_s": 5.0,
+    "measured_multifit_23_models_n12_s": 2.5,
+    "measured_single_fit_s": 0.145,
+    "verdict": "within budget"
+  },
+  "surface": {
+    "models": 23,
+    "exported_functions": 29,
+    "r_source_lines": 1570,
+    "test_blocks": 27,
+    "test_expectations": 107
+  },
+  "quality_gate": {
+    "r_cmd_check": "Status: OK",
+    "errors": 0,
+    "warnings": 0,
+    "notes": 0,
+    "vignette_rebuilt_during_check": true,
+    "command": "R CMD build . && R CMD check --no-manual sarforms_0.1.0.tar.gz"
+  },
+  "model_convergence": {
+    "models_fitted": 23,
+    "converged_on_demo_data": 23,
+    "engines": {
+      "nls_port": 21,
+      "lbfgsb_fallback": 2
+    },
+    "note": "the two fallback fits are weibull4 and beta_p, the 4-parameter models; see ADR-005"
+  },
+  "literature_scan": {
+    "source": "Europe PMC REST full-text search",
+    "date_window": "2016-01-01 to 2026-12-31",
+    "records_matched": 994,
+    "open_access_with_retrievable_fulltext": 496,
+    "full_text_parsed": 313,
+    "fetch_failures": 183,
+    "mentioning_a_species_area_relationship": 289,
+    "fitting_models": 189,
+    "same_paragraph_usage_pct": {
+      "power": 31.5,
+      "linear": 18.0,
+      "logarithmic": 7.6,
+      "small_island_effect": 4.5,
+      "exponential": 3.1,
+      "piecewise_breakpoint": 2.1,
+      "monod": 1.4,
+      "weibull": 1.4,
+      "kobayashi": 1.4,
+      "logistic": 1.0,
+      "negative_exponential": 1.0
+    },
+    "caveats": [
+      "counts are lower bounds for the power model: papers that write S = cA^z without naming it are not counted",
+      "the linear row is an upper bound: the pattern matches any mention of linear regression",
+      "Europe PMC under-covers BES/Wiley ecology journals, so the methodological core is under-represented",
+      "183 of 496 full texts failed to fetch under load, so the sample is 63% of the open-access set"
+    ]
+  },
+  "known_gaps": [
+    "no standard errors on coefficients (log-parameterisation plus L-BFGS-B leaves no Hessian)",
+    "no breakpoint or small-island-effect detection by design (ADR-004)",
+    "the vignette's claims were checked by eye against rendered output, not by an automated assertion"
+  ]
+}
