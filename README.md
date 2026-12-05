@@ -92,7 +92,7 @@ in the repository rather than in this README:
 ```sh
 R CMD build .
 R CMD check --no-manual sarforms_0.1.0.tar.gz     # Status: OK
-Rscript -e 'testthat::test_local(".")'            # 107 assertions, 27 test blocks
+Rscript -e 'testthat::test_local(".")'            # 125 assertions, 30 test blocks
 ```
 
 The literature scan that justified the model set is reproducible:

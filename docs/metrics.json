@@ -5,20 +5,24 @@
   "environment": {
     "r_version": "4.3.1",
     "platform": "x86_64-w64-mingw32 (Windows 11)",
-    "runtime_dependencies": ["stats", "graphics", "utils"]
+    "runtime_dependencies": [
+      "stats",
+      "graphics",
+      "utils"
+    ]
   },
   "budget": {
     "spec_runtime_budget_s": 5.0,
-    "measured_multifit_23_models_n12_s": 2.5,
+    "measured_multifit_23_models_n12_s": 1.05,
     "measured_single_fit_s": 0.145,
     "verdict": "within budget"
   },
   "surface": {
     "models": 23,
     "exported_functions": 29,
-    "r_source_lines": 1570,
-    "test_blocks": 27,
-    "test_expectations": 107
+    "r_source_lines": 1620,
+    "test_blocks": 30,
+    "test_expectations": 125
   },
   "quality_gate": {
     "r_cmd_check": "Status: OK",
@@ -27,15 +31,6 @@
     "notes": 0,
     "vignette_rebuilt_during_check": true,
     "command": "R CMD build . && R CMD check --no-manual sarforms_0.1.0.tar.gz"
-  },
-  "model_convergence": {
-    "models_fitted": 23,
-    "converged_on_demo_data": 23,
-    "engines": {
-      "nls_port": 21,
-      "lbfgsb_fallback": 2
-    },
-    "note": "the two fallback fits are weibull4 and beta_p, the 4-parameter models; see ADR-005"
   },
   "literature_scan": {
     "source": "Europe PMC REST full-text search",
@@ -64,11 +59,32 @@
       "the linear row is an upper bound: the pattern matches any mention of linear regression",
       "Europe PMC under-covers BES/Wiley ecology journals, so the methodological core is under-represented",
       "183 of 496 full texts failed to fetch under load, so the sample is 63% of the open-access set"
-    ]
+    ],
+    "raw_records": "docs/scan/papers.jsonl (496 deduplicated records)"
   },
   "known_gaps": [
     "no standard errors on coefficients (log-parameterisation plus L-BFGS-B leaves no Hessian)",
     "no breakpoint or small-island-effect detection by design (ADR-004)",
-    "the vignette's claims were checked by eye against rendered output, not by an automated assertion"
-  ]
+    "lomolino, he_legendre and morgan_mercer_flodin are one curve in three parameterisations (documented, not merged)",
+    "power_rosenzweig can fit a numerically degenerate k/c pair with a plausible r2 (deferred, REVIEW.md #25)"
+  ],
+  "information_criteria": {
+    "aic": "n*(log(2*pi) + 1 + log(RSS/n)) + 2*P, P = k + 1 (variance included)",
+    "aicc": "AIC + 2*P*(P+1)/(n-P-1), undefined when n - P - 1 <= 0",
+    "verification": "a test asserts aic == stats::AIC(nls_fit) to 1e-8",
+    "note": "changed by review finding #1; earlier builds used k instead of P"
+  },
+  "model_fitting": {
+    "models_fitted": 23,
+    "converged_on_demo_data": 23,
+    "degenerate_parameter_at_bound": [
+      "weibull4 (c)",
+      "beta_p (f)"
+    ],
+    "engines": {
+      "nls_port": 21,
+      "lbfgsb_fallback": 2
+    },
+    "note": "the two fallback fits are also the two degenerate ones; the warning and the at_bound field make that visible"
+  }
 }
