@@ -15,14 +15,14 @@ library(sarforms)
 
 # 1. evaluate any curve
 sar_power(c(1, 10, 100), c = 5, z = 0.3)
-#> [1]   5.000  12.537  19.854
+#> [1]  5.000  9.976 19.905
 
 # 2. fit one model to your data
 d <- sar_demo()
 fit <- sar_fit(d$area, d$species, model = "power")
 coef(fit)
-#>        c        z
-#> 11.3194  0.3051
+#>         c         z
+#> 12.952461  0.287805
 
 # 3. compare candidates on one AICc table
 mf <- sar_multifit(d$area, d$species)
